@@ -69,8 +69,8 @@ def node(h):
 
 
 # ------------------------------------------------------------------ boards
-N = 6		# first column of the NodeMCU
-M = 39		# first column of the CS5460A module
+N = 4		# first column of the NodeMCU
+M = 37		# first column of the CS5460A module
 MCU_T = ["VIN", "G", "RST", "EN", "3V", "G", "SK", "S0", "SC", "S1", "S2", "S3",
 	 "VU", "G", "A0"]
 MCU_B = ["3V", "G", "TX", "RX", "D8", "D7", "D6", "D5", "G", "3V", "D4", "D3",
@@ -78,7 +78,7 @@ MCU_B = ["3V", "G", "TX", "RX", "D8", "D7", "D6", "D5", "G", "3V", "D4", "D3",
 MOD_T = ["ULK", "MDE", "PON", "EUT", "EIR", "GND", "GND", "VD+"]
 MOD_B = ["RST", "CS", "SDI", "SDO", "SLK", "INT", "GND", "VA+"]
 
-pins = {}	# "U1.D5@j13" -> hole
+pins = {}	# "U1.D5@j11" -> hole
 for i, (t, b) in enumerate(zip(MCU_T, MCU_B)):
 	pins[f"U1.{t}@a{N + i}"] = f"a{N + i}"
 	pins[f"U1.{b}@j{N + i}"] = f"j{N + i}"
@@ -124,7 +124,7 @@ wire("VA+ to 5 V", f"j{M + 7}", f"BP{M + 7}")
 wire("GND for VIN", "a33", "TM33")
 wire("GND for R2", "a56", "TM56")
 wire("RST to VD+ (3V3)", f"g{M}", f"e{M + 7}")
-wire("5 V to bottom +", "j28", "BP28")
+wire("5 V to bottom +", "j26", "BP26")
 # signals
 wire("D2 (EOUT)", f"f{N + 12}", f"e{N + 16}")
 wire("to EUT", f"b{N + 16}", f"b{M + 3}")
@@ -135,8 +135,8 @@ wire("D5 to SLK", f"g{N + 7}", f"g{M + 4}")
 wire("D6 to SDO", f"h{N + 6}", f"h{M + 3}")
 wire("D7", f"i{N + 5}", f"i{N + 15}")
 wire("to SDI", f"j{N + 15}", f"j{M + 2}")
-wire("VU (5 V)", f"d{N + 12}", "d28")
-wire("5 V, lay before 25-27", "e28", "i28")
+wire("VU (5 V)", f"d{N + 12}", "d26")
+wire("5 V, lay before 25-27", "e26", "i26")
 
 parts = {"R1": ("TP52", "a52", "R1 1k"), "R2": ("b52", "b56", "R2 10 Ω")}
 # leads from the module's screw terminals / pads, over the top
@@ -145,10 +145,10 @@ leads = [("VIN+", "d33", BLK), ("VIN-", "e33", BLK),
 
 # ------------------------------------------------------------------ net check
 EXPECT = {
-	"GND": {"U1.G@a7", "U1.G@a11", "U1.G@a19", "U1.G@j7", "U1.G@j14",
-		"U2.MDE", "U2.GND@d44", "U2.GND@d45", "U2.GND@i45",
+	"GND": {"U1.G@a5", "U1.G@a9", "U1.G@a17", "U1.G@j5", "U1.G@j12",
+		"U2.MDE", "U2.GND@d42", "U2.GND@d43", "U2.GND@i43",
 		"R2.2", "U2.VIN+", "U2.VIN-", "U2.IIN-"},
-	"3V3": {"U1.3V@a10", "U1.3V@j6", "U1.3V@j15", "U2.PON", "U2.VD+", "U2.RST",
+	"3V3": {"U1.3V@a8", "U1.3V@j4", "U1.3V@j13", "U2.PON", "U2.VD+", "U2.RST",
 		"R1.1"},
 	"5V": {"U1.VU", "U2.VA+"},
 	"EOUT": {"U1.D2", "U2.EUT"}, "EDIR": {"U1.D1", "U2.EIR"},
@@ -226,8 +226,8 @@ if gotsets != want:
 	for s in want - gotsets:
 		print("missing net:", sorted(s), file=sys.stderr)
 	fail("wiring does not match the nets")
-for rail, pin in (("TM", "U1.G@j7"), ("BM", "U1.G@j7"), ("TP", "U1.3V@j6"),
-		  ("BP", "U1.VU@a18")):
+for rail, pin in (("TM", "U1.G@j5"), ("BM", "U1.G@j5"), ("TP", "U1.3V@j4"),
+		  ("BP", "U1.VU@a16")):
 	for half in "LR":
 		if find(rail + half) != find(at[pin]):
 			fail(f"rail {rail}{half} not connected")

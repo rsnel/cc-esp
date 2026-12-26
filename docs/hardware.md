@@ -15,7 +15,7 @@ Top + rail: 3.3 V. Bottom + rail: 5 V (from VU, later from the DC-DC converter).
 Both − rails: GND.
 
 Holes are named as on this breadboard: A–E are numbered −1 to 61 from left to
-right, F–J 61 to −1. The hole right below E28 is F32 (together 60). The rails use
+right, F–J 61 to −1. The hole right below E26 is F34 (together 60). The rails use
 the numbers next to them.
 
 ## Parts
@@ -45,7 +45,7 @@ the numbers next to them.
 * Lay the wires in the order of the list, but 31 before 25. Short wires lie
   flat and the long ones, which have room to bend, go over them: 19 under 25
   and 26, 20 under 29, 31 under 25, 26 and 27.
-* The USB connector sits about 9 mm inside the edge of the breadboard. Try the
+* The USB connector sits about 4 mm inside the edge of the breadboard. Try the
   plug before laying the wires: a thick one may touch the breadboard.
 * The rails are bridged in the middle (1–4); not needed if yours run through.
 * RESET, MODE and PFMON are tied (wires 19, 11, 12): in the Fa(hr)rad the
@@ -58,7 +58,7 @@ the numbers next to them.
 1. Before USB: no short between any of the three: 3.3 V (top +), 5 V (bottom +)
    and GND.
 2. With only the NodeMCU in place and USB connected: 3.3 V on the top +
-   rail, 4.5–5.5 V on the bottom + rail and at F14 (VA+).
+   rail, 4.5–5.5 V on the bottom + rail and at F16 (VA+).
 3. USB off, put the module in, connect the leads and resistors.
 
 ## Test program
