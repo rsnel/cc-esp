@@ -31,7 +31,7 @@ W, H = X0 + 62 * P + 60, 1050
 RY = {"TM": -5, "TP": -4, "BM": 15, "BP": 16}
 for i, r in enumerate("abcdefghij"):
 	RY[r] = i if i < 5 else i + 2
-RAILCOLS = [c for s in (1, 7, 13, 19, 25, 32, 38, 44, 50, 56)
+RAILCOLS = [c for s in (1, 7, 13, 19, 25, 31, 37, 43, 49, 55)
 	    for c in range(s, s + 5)]
 
 LENGTHS = list(range(1, 11)) + [20, 30, 40, 50]	# in 0.1 inch
@@ -105,7 +105,7 @@ def wire(desc, a, b):
 
 # rails
 for r in ("TM", "TP", "BM", "BP"):
-	wire("rail bridge", f"{r}29", f"{r}32")
+	wire("rail bridge", f"{r}29", f"{r}31")
 wire("GND", f"b{N + 1}", f"b{N - 1}")
 wire("GND to top −", f"a{N - 1}", f"TM{N - 1}")
 wire("3V3", f"c{N + 4}", f"c{N - 2}")
@@ -326,7 +326,7 @@ e(f"<rect x='{X(-.2)}' y='{Y(5)}' width='{61.4 * P}' height='{P}' "
 for r, lab, col, dy in (("TM", "− GND", BLU, -.5), ("TP", "+ 3V3", RED, .5),
 			("BM", "− GND", BLU, -.5), ("BP", "+ 5V", RED, .5)):
 	y = Y(RY[r])
-	for a, b in ((.6, 29.6), (31.4, 60.4)):
+	for a, b in ((.6, 29.5), (30.5, 59.4)):
 		e(f"<line x1='{X(a)}' x2='{X(b)}' y1='{y + dy * P}' "
 		  f"y2='{y + dy * P}' stroke='{col}' stroke-width='1.6'/>")
 	text(X(-.5), y + 4, lab, 11, "end", col, "bold")
