@@ -19,7 +19,7 @@ Both − rails: GND.
 * NodeMCU v3 and the CS5460A breakout (4.096 MHz crystal), with pin headers
 * full-size breadboard
 * preformed breadboard wires; the drawing lists how many of each length (in
-  0.1 inch, straight only), nine of length 5
+  0.1 inch, straight only), ten of length 5
 * 4 flexible wires for VIN± and IIN±
 * R1 1 kΩ, R2 10 Ω
 
@@ -40,6 +40,7 @@ Both − rails: GND.
   height for one wire on top of another.
 * Lay wires 1–31 in the order of the list. Wire 19 goes in before 25 and 26, and
   20 before 29; wire 31 goes over 25, 26 and 27, between the two boards.
+* The USB end of the NodeMCU sticks out over the edge of the breadboard.
 * The rails are bridged in the middle (1–4); not needed if yours run through.
 * RESET, MODE and PFMON are tied (wires 19, 11, 12): in the Fa(hr)rad the
   floating pins caused resets. Wire 19 runs under the module as it does there.
@@ -51,14 +52,14 @@ Both − rails: GND.
 1. Before USB: no short between any of the three: 3.3 V (top +), 5 V (bottom +)
    and GND.
 2. With only the NodeMCU in place and USB connected: 3.3 V on the top +
-   rail, 4.5–5.5 V on the bottom + rail and at f44 (VA+).
+   rail, 4.5–5.5 V on the bottom + rail and at f42 (VA+).
 3. USB off, put the module in, connect the leads and resistors.
 
 ## Test program
 
     pio run -e cstest -t upload -t monitor
 
-`h` lists the commands. With IIN+ on c50 the input is 3.3 V · 10/1010 =
+`h` lists the commands. With IIN+ on c48 the input is 3.3 V · 10/1010 =
 **about 33 mV**. Full scale is ±50 mV.
 
 | step | do | expect |
@@ -66,9 +67,9 @@ Both − rails: GND.
 | 1 | start | `SPI test: 1000/1000 correct` |
 | 2 | leave it running | V 0.5000 and constant; Irms and Iavg about +33 mV |
 | 3 | watch the pulses | about 2.6 per second, all `+`; the two totals (E and EOUT) stay together |
-| 4 | swap IIN+ and IIN− (c50 ↔ c54) | Iavg about −33 mV, pulses counted as `-` |
-| 5 | IIN+ to d54, then `c` | the offset; Iavg around 0 afterwards |
-| 6 | IIN+ back to c50, then `v 0.25` | V 0.2500, Iavg unchanged, half as many pulses |
+| 4 | swap IIN+ and IIN− (c48 ↔ c52) | Iavg about −33 mV, pulses counted as `-` |
+| 5 | IIN+ to d52, then `c` | the offset; Iavg around 0 afterwards |
+| 6 | IIN+ back to c48, then `v 0.25` | V 0.2500, Iavg unchanged, half as many pulses |
 
 * Step 6 shows that the forced voltage enters the energy calculation, which is
   what method 1 depends on.

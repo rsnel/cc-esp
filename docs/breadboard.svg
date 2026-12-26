@@ -1,225 +1,224 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='1640' height='1050' viewBox='0 0 1640 1050'>
-<rect width='1640' height='1050' fill='white'/>
+<svg xmlns='http://www.w3.org/2000/svg' width='1664' height='1050' viewBox='0 0 1664 1050'>
+<rect width='1664' height='1050' fill='white'/>
 <text x='40.0' y='36.0' font-size='20' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>cc-esp: CS5460A test setup, NodeMCU v3 and CS5460A on a full-size breadboard</text>
 <text x='40.0' y='58.0' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Seen from above, number 1 and USB on the left. If your board has j on top, read a–j as j–a: the positions count, not the letters.</text>
 <text x='40.0' y='96.0' font-size='13' text-anchor='start' fill='#d32f2f' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>New breakout: first check that VD+ and VA+ are NOT connected on it. If they are, 5 V reaches the ESP8266.</text>
 <text x='40.0' y='76.0' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Top + rail is 3.3 V, bottom + rail is 5 V, both − rails are GND. Wire colours follow the length, as in a set of preformed wires: red does not mean 5 V.</text>
-<rect x='87.2' y='118' width='1473.6' height='552' rx='8' fill='#f3f1ea' stroke='#c9c4b5' stroke-width='2'/>
-<rect x='87.2' y='382' width='1473.6' height='24' fill='#e2ded2'/>
-<line x1='106.4' x2='802.4000000000001' y1='130.0' y2='130.0' stroke='#1e6fd9' stroke-width='1.6'/>
-<line x1='845.5999999999999' x2='1541.6' y1='130.0' y2='130.0' stroke='#1e6fd9' stroke-width='1.6'/>
-<text x='80.0' y='146.0' font-size='11' text-anchor='end' fill='#1e6fd9' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>− GND</text>
-<rect x='113' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='111.2' y='118' width='1473.6' height='552' rx='8' fill='#f3f1ea' stroke='#c9c4b5' stroke-width='2'/>
+<rect x='111.2' y='382' width='1473.6' height='24' fill='#e2ded2'/>
+<line x1='130.4' x2='826.4000000000001' y1='130.0' y2='130.0' stroke='#1e6fd9' stroke-width='1.6'/>
+<line x1='869.5999999999999' x2='1565.6' y1='130.0' y2='130.0' stroke='#1e6fd9' stroke-width='1.6'/>
+<text x='104.0' y='146.0' font-size='11' text-anchor='end' fill='#1e6fd9' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>− GND</text>
 <rect x='137' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='209' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='257' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='233' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='281' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='305' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='329' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='353' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='401' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='377' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='425' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='449' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='473' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='497' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='545' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='521' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='569' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='593' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='617' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='641' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='689' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='665' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='713' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='737' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='761' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='785' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='857' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='809' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='881' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='905' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='929' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='953' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='1001' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='977' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1025' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1049' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1073' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1097' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='1145' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='1121' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1169' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1193' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1217' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1241' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='1289' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='1265' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1313' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1337' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1361' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1385' y='139' width='6' height='6' fill='#7d7768'/>
-<rect x='1433' y='139' width='6' height='6' fill='#7d7768'/>
+<rect x='1409' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1457' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1481' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='139' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='139' width='6' height='6' fill='#7d7768'/>
-<line x1='106.4' x2='802.4000000000001' y1='178.0' y2='178.0' stroke='#d32f2f' stroke-width='1.6'/>
-<line x1='845.5999999999999' x2='1541.6' y1='178.0' y2='178.0' stroke='#d32f2f' stroke-width='1.6'/>
-<text x='80.0' y='170.0' font-size='11' text-anchor='end' fill='#d32f2f' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>+ 3V3</text>
-<rect x='113' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='139' width='6' height='6' fill='#7d7768'/>
+<line x1='130.4' x2='826.4000000000001' y1='178.0' y2='178.0' stroke='#d32f2f' stroke-width='1.6'/>
+<line x1='869.5999999999999' x2='1565.6' y1='178.0' y2='178.0' stroke='#d32f2f' stroke-width='1.6'/>
+<text x='104.0' y='170.0' font-size='11' text-anchor='end' fill='#d32f2f' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>+ 3V3</text>
 <rect x='137' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='209' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='257' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='233' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='281' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='305' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='329' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='353' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='401' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='377' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='425' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='449' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='473' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='497' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='545' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='521' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='569' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='593' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='617' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='641' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='689' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='665' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='713' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='737' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='761' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='785' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='857' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='809' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='881' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='905' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='929' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='953' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='1001' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='977' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1025' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1049' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1073' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1097' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='1145' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='1121' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1169' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1193' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1217' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1241' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='1289' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='1265' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1313' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1337' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1361' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1385' y='163' width='6' height='6' fill='#7d7768'/>
-<rect x='1433' y='163' width='6' height='6' fill='#7d7768'/>
+<rect x='1409' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1457' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1481' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='163' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='163' width='6' height='6' fill='#7d7768'/>
-<line x1='106.4' x2='802.4000000000001' y1='610.0' y2='610.0' stroke='#1e6fd9' stroke-width='1.6'/>
-<line x1='845.5999999999999' x2='1541.6' y1='610.0' y2='610.0' stroke='#1e6fd9' stroke-width='1.6'/>
-<text x='80.0' y='626.0' font-size='11' text-anchor='end' fill='#1e6fd9' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>− GND</text>
-<rect x='113' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='163' width='6' height='6' fill='#7d7768'/>
+<line x1='130.4' x2='826.4000000000001' y1='610.0' y2='610.0' stroke='#1e6fd9' stroke-width='1.6'/>
+<line x1='869.5999999999999' x2='1565.6' y1='610.0' y2='610.0' stroke='#1e6fd9' stroke-width='1.6'/>
+<text x='104.0' y='626.0' font-size='11' text-anchor='end' fill='#1e6fd9' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>− GND</text>
 <rect x='137' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='209' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='257' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='233' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='281' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='305' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='329' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='353' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='401' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='377' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='425' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='449' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='473' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='497' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='545' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='521' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='569' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='593' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='617' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='641' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='689' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='665' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='713' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='737' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='761' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='785' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='857' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='809' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='881' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='905' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='929' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='953' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='1001' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='977' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1025' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1049' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1073' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1097' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='1145' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='1121' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1169' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1193' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1217' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1241' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='1289' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='1265' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1313' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1337' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1361' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1385' y='619' width='6' height='6' fill='#7d7768'/>
-<rect x='1433' y='619' width='6' height='6' fill='#7d7768'/>
+<rect x='1409' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1457' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1481' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='619' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='619' width='6' height='6' fill='#7d7768'/>
-<line x1='106.4' x2='802.4000000000001' y1='658.0' y2='658.0' stroke='#d32f2f' stroke-width='1.6'/>
-<line x1='845.5999999999999' x2='1541.6' y1='658.0' y2='658.0' stroke='#d32f2f' stroke-width='1.6'/>
-<text x='80.0' y='650.0' font-size='11' text-anchor='end' fill='#d32f2f' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>+ 5V</text>
-<rect x='113' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='619' width='6' height='6' fill='#7d7768'/>
+<line x1='130.4' x2='826.4000000000001' y1='658.0' y2='658.0' stroke='#d32f2f' stroke-width='1.6'/>
+<line x1='869.5999999999999' x2='1565.6' y1='658.0' y2='658.0' stroke='#d32f2f' stroke-width='1.6'/>
+<text x='104.0' y='650.0' font-size='11' text-anchor='end' fill='#d32f2f' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>+ 5V</text>
 <rect x='137' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='209' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='257' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='233' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='281' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='305' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='329' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='353' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='401' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='377' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='425' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='449' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='473' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='497' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='545' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='521' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='569' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='593' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='617' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='641' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='689' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='665' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='713' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='737' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='761' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='785' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='857' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='809' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='881' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='905' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='929' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='953' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='1001' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='977' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1025' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1049' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1073' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1097' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='1145' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='1121' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1169' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1193' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1217' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1241' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='1289' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='1265' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1313' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1337' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1361' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1385' y='643' width='6' height='6' fill='#7d7768'/>
-<rect x='1433' y='643' width='6' height='6' fill='#7d7768'/>
+<rect x='1409' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1457' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1481' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='643' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='643' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='266.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>a</text>
-<rect x='113' y='259' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='643' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='266.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>a</text>
 <rect x='137' y='259' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='259' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='259' width='6' height='6' fill='#7d7768'/>
@@ -279,8 +278,8 @@
 <rect x='1481' y='259' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='259' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='259' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='290.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>b</text>
-<rect x='113' y='283' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='259' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='290.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>b</text>
 <rect x='137' y='283' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='283' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='283' width='6' height='6' fill='#7d7768'/>
@@ -340,8 +339,8 @@
 <rect x='1481' y='283' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='283' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='283' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='314.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>c</text>
-<rect x='113' y='307' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='283' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='314.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>c</text>
 <rect x='137' y='307' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='307' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='307' width='6' height='6' fill='#7d7768'/>
@@ -401,8 +400,8 @@
 <rect x='1481' y='307' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='307' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='307' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='338.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>d</text>
-<rect x='113' y='331' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='307' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='338.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>d</text>
 <rect x='137' y='331' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='331' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='331' width='6' height='6' fill='#7d7768'/>
@@ -462,8 +461,8 @@
 <rect x='1481' y='331' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='331' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='331' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='362.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>e</text>
-<rect x='113' y='355' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='331' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='362.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>e</text>
 <rect x='137' y='355' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='355' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='355' width='6' height='6' fill='#7d7768'/>
@@ -523,8 +522,8 @@
 <rect x='1481' y='355' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='355' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='355' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='434.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>f</text>
-<rect x='113' y='427' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='355' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='434.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>f</text>
 <rect x='137' y='427' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='427' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='427' width='6' height='6' fill='#7d7768'/>
@@ -584,8 +583,8 @@
 <rect x='1481' y='427' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='427' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='427' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='458.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>g</text>
-<rect x='113' y='451' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='427' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='458.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>g</text>
 <rect x='137' y='451' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='451' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='451' width='6' height='6' fill='#7d7768'/>
@@ -645,8 +644,8 @@
 <rect x='1481' y='451' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='451' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='451' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='482.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>h</text>
-<rect x='113' y='475' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='451' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='482.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>h</text>
 <rect x='137' y='475' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='475' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='475' width='6' height='6' fill='#7d7768'/>
@@ -706,8 +705,8 @@
 <rect x='1481' y='475' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='475' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='475' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='506.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>i</text>
-<rect x='113' y='499' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='475' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='506.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>i</text>
 <rect x='137' y='499' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='499' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='499' width='6' height='6' fill='#7d7768'/>
@@ -767,8 +766,8 @@
 <rect x='1481' y='499' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='499' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='499' width='6' height='6' fill='#7d7768'/>
-<text x='1551.2' y='530.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>j</text>
-<rect x='113' y='523' width='6' height='6' fill='#7d7768'/>
+<rect x='1553' y='499' width='6' height='6' fill='#7d7768'/>
+<text x='1575.2' y='530.0' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>j</text>
 <rect x='137' y='523' width='6' height='6' fill='#7d7768'/>
 <rect x='161' y='523' width='6' height='6' fill='#7d7768'/>
 <rect x='185' y='523' width='6' height='6' fill='#7d7768'/>
@@ -828,364 +827,365 @@
 <rect x='1481' y='523' width='6' height='6' fill='#7d7768'/>
 <rect x='1505' y='523' width='6' height='6' fill='#7d7768'/>
 <rect x='1529' y='523' width='6' height='6' fill='#7d7768'/>
-<text x='116.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
-<text x='116.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
-<text x='212.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='212.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='332.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
-<text x='332.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
-<text x='452.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>15</text>
-<text x='452.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>15</text>
-<text x='572.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
-<text x='572.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
-<text x='692.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>25</text>
-<text x='692.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>25</text>
-<text x='812.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
-<text x='812.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
-<text x='932.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>35</text>
-<text x='932.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>35</text>
-<text x='1052.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>40</text>
-<text x='1052.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>40</text>
-<text x='1172.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>45</text>
-<text x='1172.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>45</text>
-<text x='1292.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>50</text>
-<text x='1292.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>50</text>
-<text x='1412.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>55</text>
-<text x='1412.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>55</text>
-<text x='1532.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>60</text>
-<text x='1532.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>60</text>
-<path d='M 788.0 142.0 L 860.0 142.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='788' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='860' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 788.0 166.0 L 860.0 166.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='788' cy='166' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='860' cy='166' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 788.0 622.0 L 860.0 622.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='788' cy='622' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='860' cy='622' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 788.0 646.0 L 860.0 646.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='788' cy='646' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='860' cy='646' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 212.0 286.0 L 164.0 286.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='212' cy='286' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='164' cy='286' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 164.0 262.0 L 164.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='164' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='164' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 284.0 310.0 L 140.0 310.0' fill='none' stroke='#1e6fd9' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='284' cy='310' r='3.4' fill='#ddd' stroke='#333'/>
+<rect x='1553' y='523' width='6' height='6' fill='#7d7768'/>
+<text x='140.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
+<text x='140.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
+<text x='236.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
+<text x='236.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
+<text x='356.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
+<text x='356.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
+<text x='476.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>15</text>
+<text x='476.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>15</text>
+<text x='596.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
+<text x='596.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
+<text x='716.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>25</text>
+<text x='716.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>25</text>
+<text x='836.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
+<text x='836.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
+<text x='956.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>35</text>
+<text x='956.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>35</text>
+<text x='1076.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>40</text>
+<text x='1076.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>40</text>
+<text x='1196.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>45</text>
+<text x='1196.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>45</text>
+<text x='1316.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>50</text>
+<text x='1316.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>50</text>
+<text x='1436.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>55</text>
+<text x='1436.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>55</text>
+<text x='1556.0' y='213.2' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>60</text>
+<text x='1556.0' y='592.4' font-size='10' text-anchor='middle' fill='#777' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>60</text>
+<path d='M 812.0 142.0 L 884.0 142.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='812' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='884' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 812.0 166.0 L 884.0 166.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='812' cy='166' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='884' cy='166' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 812.0 622.0 L 884.0 622.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='812' cy='622' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='884' cy='622' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 812.0 646.0 L 884.0 646.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='812' cy='646' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='884' cy='646' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 476.0 286.0 L 524.0 286.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='476' cy='286' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='524' cy='286' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 524.0 262.0 L 524.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='524' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='524' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 260.0 310.0 L 140.0 310.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='260' cy='310' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='140' cy='310' r='3.4' fill='#ddd' stroke='#333'/>
 <path d='M 140.0 262.0 L 140.0 166.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='140' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='140' cy='166' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 212.0 478.0 L 164.0 478.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='212' cy='478' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='164' cy='478' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 164.0 526.0 L 164.0 622.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='164' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='164' cy='622' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 1004.0 262.0 L 1004.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M 188.0 478.0 L 140.0 478.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='188' cy='478' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='140' cy='478' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 140.0 526.0 L 140.0 622.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='140' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='140' cy='622' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 980.0 262.0 L 980.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='980' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='980' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 1004.0 262.0 L 1028.0 166.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='1004' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1004' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 1028.0 262.0 L 1028.0 166.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='1028' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='1028' cy='166' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 1124.0 262.0 L 1100.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='1124' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 1100.0 262.0 L 1100.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='1100' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='1100' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 1148.0 262.0 L 1148.0 166.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='1148' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1148' cy='166' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 1124.0 526.0 L 1100.0 622.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='1124' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 1124.0 262.0 L 1124.0 166.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='1124' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1124' cy='166' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 1100.0 526.0 L 1100.0 622.0' fill='none' stroke='#e8bd00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='1100' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='1100' cy='622' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 1148.0 526.0 L 1148.0 646.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='1148' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1148' cy='646' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 764.0 262.0 L 764.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='764' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='764' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 1388.0 262.0 L 1388.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='1388' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1388' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 980.0 454.0 L 1148.0 358.0' fill='none' stroke='#8c8c8c' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='980' cy='454' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1148' cy='358' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 716.0 526.0 L 716.0 646.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='716' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 1124.0 526.0 L 1124.0 646.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='1124' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1124' cy='646' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 740.0 262.0 L 740.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='740' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='740' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 1364.0 262.0 L 1364.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='1364' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1364' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 956.0 454.0 L 1124.0 358.0' fill='none' stroke='#8c8c8c' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='956' cy='454' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1124' cy='358' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 692.0 526.0 L 716.0 646.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='692' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='716' cy='646' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 452.0 430.0 L 548.0 358.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='452' cy='430' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='548' cy='358' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 548.0 286.0 L 1028.0 286.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='548' cy='286' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1028' cy='286' r='3.4' fill='#ddd' stroke='#333'/>
 <path d='M 476.0 430.0 L 572.0 358.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='476' cy='430' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='572' cy='358' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 572.0 286.0 L 1052.0 286.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='572' cy='286' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1052' cy='286' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 500.0 430.0 L 596.0 358.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M 572.0 310.0 L 1052.0 310.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='572' cy='310' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1052' cy='310' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 500.0 430.0 L 980.0 430.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='500' cy='430' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='596' cy='358' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 596.0 310.0 L 1076.0 310.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='596' cy='310' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1076' cy='310' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 524.0 430.0 L 1004.0 430.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='524' cy='430' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1004' cy='430' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 356.0 454.0 L 1076.0 454.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='356' cy='454' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1076' cy='454' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 332.0 478.0 L 1052.0 478.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='332' cy='478' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1052' cy='478' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 308.0 502.0 L 548.0 502.0' fill='none' stroke='#7b4a2a' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='308' cy='502' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='548' cy='502' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 548.0 526.0 L 1028.0 526.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='548' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1028' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 476.0 334.0 L 716.0 334.0' fill='none' stroke='#7b4a2a' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='476' cy='334' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='716' cy='334' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 716.0 358.0 L 716.0 502.0' fill='none' stroke='#1e6fd9' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='716' cy='358' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='716' cy='502' r='3.4' fill='#ddd' stroke='#333'/>
-<rect x='82.39999999999999' y='245.2' width='547.1999999999999' height='297.59999999999997' rx='7' fill='#16324a' fill-opacity='0.38' stroke='#16324a' stroke-width='2' stroke-dasharray='none'/>
-<rect x='908' y='314.8' width='312' height='218.40000000000003' rx='7' fill='#1d1d1d' fill-opacity='0.38' stroke='#1d1d1d' stroke-width='2' stroke-dasharray='none'/>
+<circle cx='980' cy='430' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 332.0 454.0 L 1052.0 454.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='332' cy='454' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1052' cy='454' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 308.0 478.0 L 1028.0 478.0' fill='none' stroke='#f57c00' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='308' cy='478' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1028' cy='478' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 284.0 502.0 L 524.0 502.0' fill='none' stroke='#7b4a2a' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='284' cy='502' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='524' cy='502' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 524.0 526.0 L 1004.0 526.0' fill='none' stroke='#d32f2f' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='524' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1004' cy='526' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 452.0 334.0 L 692.0 334.0' fill='none' stroke='#7b4a2a' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='452' cy='334' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='692' cy='334' r='3.4' fill='#ddd' stroke='#333'/>
+<path d='M 692.0 358.0 L 692.0 502.0' fill='none' stroke='#1e6fd9' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='692' cy='358' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='692' cy='502' r='3.4' fill='#ddd' stroke='#333'/>
+<rect x='58.39999999999999' y='245.2' width='547.1999999999999' height='297.59999999999997' rx='7' fill='#16324a' fill-opacity='0.38' stroke='#16324a' stroke-width='2' stroke-dasharray='none'/>
+<rect x='884' y='314.8' width='312' height='218.40000000000003' rx='7' fill='#1d1d1d' fill-opacity='0.38' stroke='#1d1d1d' stroke-width='2' stroke-dasharray='none'/>
+<rect x='159' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
+<rect x='153.7' y='242.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='164.0' y='251.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VIN</text>
 <rect x='183' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='177.7' y='242.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='188.0' y='251.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VIN</text>
+<rect x='183.0' y='242.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='188.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
 <rect x='207' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='207.0' y='242.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='212.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
+<rect x='201.7' y='242.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='212.0' y='251.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>RST</text>
 <rect x='231' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='225.7' y='242.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='236.0' y='251.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>RST</text>
+<rect x='227.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='236.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>EN</text>
 <rect x='255' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='251.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='260.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>EN</text>
+<text x='260.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>3V</text>
 <rect x='279' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='275.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='284.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>3V</text>
+<rect x='279.0' y='242.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='284.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
 <rect x='303' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='303.0' y='242.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='308.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
+<rect x='299.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='308.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SK</text>
 <rect x='327' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='323.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='332.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SK</text>
+<text x='332.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>S0</text>
 <rect x='351' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='347.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='356.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>S0</text>
+<text x='356.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SC</text>
 <rect x='375' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='371.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='380.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SC</text>
+<text x='380.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>S1</text>
 <rect x='399' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='395.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='404.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>S1</text>
+<text x='404.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>S2</text>
 <rect x='423' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='419.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='428.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>S2</text>
+<text x='428.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>S3</text>
 <rect x='447' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='443.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='452.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>S3</text>
+<text x='452.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VU</text>
 <rect x='471' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='467.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='476.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VU</text>
+<rect x='471.0' y='242.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='476.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
 <rect x='495' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='495.0' y='242.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='500.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
-<rect x='519' y='257' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='515.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='524.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>A0</text>
+<rect x='491.5' y='242.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='500.0' y='251.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>A0</text>
+<rect x='159' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
+<rect x='155.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='164.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>3V</text>
 <rect x='183' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='179.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='188.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>3V</text>
+<rect x='183.0' y='537.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='188.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
 <rect x='207' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='207.0' y='537.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='212.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
+<rect x='203.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='212.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>TX</text>
 <rect x='231' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='227.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='236.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>TX</text>
+<text x='236.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>RX</text>
 <rect x='255' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='251.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='260.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>RX</text>
+<text x='260.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D8</text>
 <rect x='279' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='275.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='284.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D8</text>
+<text x='284.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D7</text>
 <rect x='303' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='299.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='308.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D7</text>
+<text x='308.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D6</text>
 <rect x='327' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='323.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='332.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D6</text>
+<text x='332.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D5</text>
 <rect x='351' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='347.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='356.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D5</text>
+<rect x='351.0' y='537.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='356.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
 <rect x='375' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='375.0' y='537.0' width='10.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='380.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>G</text>
+<rect x='371.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='380.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>3V</text>
 <rect x='399' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='395.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='404.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>3V</text>
+<text x='404.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D4</text>
 <rect x='423' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='419.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='428.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D4</text>
+<text x='428.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D3</text>
 <rect x='447' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='443.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='452.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D3</text>
+<text x='452.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D2</text>
 <rect x='471' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='467.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='476.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D2</text>
+<text x='476.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D1</text>
 <rect x='495' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='491.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='500.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D1</text>
-<rect x='519' y='521' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='515.5' y='537.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='524.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D0</text>
+<text x='500.0' y='546.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>D0</text>
+<rect x='951' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
+<rect x='945.6' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='956.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>ULK</text>
 <rect x='975' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='969.6' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='980.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>ULK</text>
+<text x='980.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>MDE</text>
 <rect x='999' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='993.6' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1004.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>MDE</text>
+<text x='1004.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>PON</text>
 <rect x='1023' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1017.6' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1028.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>PON</text>
+<text x='1028.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>EUT</text>
 <rect x='1047' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1041.7' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1052.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>EUT</text>
+<text x='1052.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>EIR</text>
 <rect x='1071' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1065.7' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1076.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>EIR</text>
+<text x='1076.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
 <rect x='1095' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1089.7' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
 <text x='1100.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
 <rect x='1119' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1113.7' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1124.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
-<rect x='1143' y='329' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='1137.7' y='314.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1148.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VD+</text>
+<text x='1124.0' y='323.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VD+</text>
+<rect x='951' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
+<rect x='945.6' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='956.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>RST</text>
 <rect x='975' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='969.6' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='980.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>RST</text>
+<rect x='971.5' y='513.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='980.0' y='522.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>CS</text>
 <rect x='999' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='995.5' y='513.0' width='17.0' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1004.0' y='522.0' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>CS</text>
+<rect x='993.6' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='1004.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SDI</text>
 <rect x='1023' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1017.6' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1028.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SDI</text>
+<text x='1028.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SDO</text>
 <rect x='1047' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1041.7' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1052.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SDO</text>
+<text x='1052.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SLK</text>
 <rect x='1071' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1065.7' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1076.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>SLK</text>
+<text x='1076.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>INT</text>
 <rect x='1095' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1089.7' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1100.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>INT</text>
+<text x='1100.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
 <rect x='1119' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
 <rect x='1113.7' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1124.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
-<rect x='1143' y='497' width='10' height='10' fill='#d4af37' stroke='#7a5f10' stroke-width='1.6'/>
-<rect x='1137.7' y='513.0' width='20.7' height='12' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1148.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VA+</text>
-<rect x='65.6' y='360.4' width='55.199999999999996' height='67.19999999999999' rx='3' fill='#c8c8c8' stroke='#666'/>
-<text x='93.2' y='398.8' font-size='12' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>USB</text>
-<rect x='420.79999999999995' y='326.8' width='132.0' height='134.39999999999998' rx='3' fill='#dfe3e6' fill-opacity='.35' stroke='#667'/>
-<rect x='238.0' y='334.4' width='116' height='19' rx='3' fill='#16324a'/>
-<text x='296.0' y='348.4' font-size='14' text-anchor='middle' fill='#fff' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>NodeMCU v3</text>
-<rect x='1164.8000000000002' y='462.4' width='54.0' height='19' rx='3' fill='#1d1d1d'/>
-<text x='1191.9' y='475.4' font-size='10.5' text-anchor='middle' fill='#fff' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>CS5460A</text>
-<line x1='1292' y1='166' x2='1292' y2='262' stroke='#8a8a8a' stroke-width='3'/>
-<rect x='1285.0' y='194.0' width='14' height='40' rx='6' fill='#e8cf9b' stroke='#8a6d3b'/>
-<text x='1306.0' y='218.0' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>R1 1k</text>
-<line x1='1292' y1='286' x2='1388' y2='286' stroke='#8a8a8a' stroke-width='3'/>
-<rect x='1317.0' y='279.0' width='46' height='14' rx='6' fill='#e8cf9b' stroke='#8a6d3b'/>
-<text x='1340.0' y='274.0' font-size='12' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>R2 10 Ω</text>
-<path d='M 941.5999999999999 401.2 L 764 334' stroke='#fff' stroke-width='7'/>
-<path d='M 941.5999999999999 401.2 L 764 334' stroke='#222' stroke-width='4' stroke-dasharray='9 3'/>
-<circle cx='764' cy='334' r='4.5' fill='#222' stroke='#fff'/>
-<path d='M 941.5999999999999 439.6 L 764 358' stroke='#fff' stroke-width='7'/>
-<path d='M 941.5999999999999 439.6 L 764 358' stroke='#222' stroke-width='4' stroke-dasharray='9 3'/>
-<circle cx='764' cy='358' r='4.5' fill='#222' stroke='#fff'/>
-<path d='M 1193.6 401.2 L 1292 310' stroke='#fff' stroke-width='7'/>
-<path d='M 1193.6 401.2 L 1292 310' stroke='#2e9e44' stroke-width='4' stroke-dasharray='9 3'/>
-<circle cx='1292' cy='310' r='4.5' fill='#2e9e44' stroke='#fff'/>
-<path d='M 1193.6 439.6 L 1388 310' stroke='#fff' stroke-width='7'/>
-<path d='M 1193.6 439.6 L 1388 310' stroke='#222' stroke-width='4' stroke-dasharray='9 3'/>
-<circle cx='1388' cy='310' r='4.5' fill='#222' stroke='#fff'/>
-<circle cx='941.5999999999999' cy='401.2' r='9' fill='#ddd' stroke='#444' stroke-width='2'/>
-<rect x='924.5999999999999' y='377.2' width='34' height='13' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='941.6' y='387.2' font-size='10.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VIN+</text>
-<circle cx='941.5999999999999' cy='439.6' r='9' fill='#ddd' stroke='#444' stroke-width='2'/>
-<rect x='924.5999999999999' y='451.6' width='34' height='13' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='941.6' y='461.6' font-size='10.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VIN−</text>
-<circle cx='1193.6' cy='401.2' r='9' fill='#ddd' stroke='#444' stroke-width='2'/>
-<rect x='1176.6' y='377.2' width='34' height='13' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1193.6' y='387.2' font-size='10.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>IIN+</text>
-<circle cx='1193.6' cy='439.6' r='9' fill='#ddd' stroke='#444' stroke-width='2'/>
-<rect x='1176.6' y='451.6' width='34' height='13' rx='2' fill='#fff' fill-opacity='.93'/>
-<text x='1193.6' y='461.6' font-size='10.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>IIN−</text>
-<circle cx='824.0' cy='142.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='824.0' y='145.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
-<circle cx='824.0' cy='166.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='824.0' y='169.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>2</text>
-<circle cx='824.0' cy='622.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='824.0' y='625.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>3</text>
-<circle cx='824.0' cy='646.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='824.0' y='649.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
-<circle cx='188.0' cy='286.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='188.0' y='289.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<circle cx='164.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='164.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
-<circle cx='176.0' cy='310.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='176.0' y='313.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>7</text>
+<text x='1124.0' y='522.0' font-size='8.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VA+</text>
+<rect x='41.60000000000001' y='360.4' width='55.199999999999996' height='67.19999999999999' rx='3' fill='#c8c8c8' stroke='#666'/>
+<text x='69.2' y='398.8' font-size='12' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>USB</text>
+<rect x='396.79999999999995' y='326.8' width='132.0' height='134.39999999999998' rx='3' fill='#dfe3e6' fill-opacity='.35' stroke='#667'/>
+<rect x='214.0' y='334.4' width='116' height='19' rx='3' fill='#16324a'/>
+<text x='272.0' y='348.4' font-size='14' text-anchor='middle' fill='#fff' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>NodeMCU v3</text>
+<rect x='1140.8000000000002' y='462.4' width='54.0' height='19' rx='3' fill='#1d1d1d'/>
+<text x='1167.9' y='475.4' font-size='10.5' text-anchor='middle' fill='#fff' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>CS5460A</text>
+<line x1='1268' y1='166' x2='1268' y2='262' stroke='#8a8a8a' stroke-width='3'/>
+<rect x='1261.0' y='194.0' width='14' height='40' rx='6' fill='#e8cf9b' stroke='#8a6d3b'/>
+<text x='1255.0' y='206.0' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>R1 1k</text>
+<line x1='1268' y1='286' x2='1364' y2='286' stroke='#8a8a8a' stroke-width='3'/>
+<rect x='1293.0' y='279.0' width='46' height='14' rx='6' fill='#e8cf9b' stroke='#8a6d3b'/>
+<text x='1316.0' y='274.0' font-size='12' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>R2 10 Ω</text>
+<path d='M 917.5999999999999 401.2 L 740 334' stroke='#fff' stroke-width='7'/>
+<path d='M 917.5999999999999 401.2 L 740 334' stroke='#222' stroke-width='4' stroke-dasharray='9 3'/>
+<circle cx='740' cy='334' r='4.5' fill='#222' stroke='#fff'/>
+<path d='M 917.5999999999999 439.6 L 740 358' stroke='#fff' stroke-width='7'/>
+<path d='M 917.5999999999999 439.6 L 740 358' stroke='#222' stroke-width='4' stroke-dasharray='9 3'/>
+<circle cx='740' cy='358' r='4.5' fill='#222' stroke='#fff'/>
+<path d='M 1169.6 401.2 L 1268 310' stroke='#fff' stroke-width='7'/>
+<path d='M 1169.6 401.2 L 1268 310' stroke='#2e9e44' stroke-width='4' stroke-dasharray='9 3'/>
+<circle cx='1268' cy='310' r='4.5' fill='#2e9e44' stroke='#fff'/>
+<path d='M 1169.6 439.6 L 1364 310' stroke='#fff' stroke-width='7'/>
+<path d='M 1169.6 439.6 L 1364 310' stroke='#222' stroke-width='4' stroke-dasharray='9 3'/>
+<circle cx='1364' cy='310' r='4.5' fill='#222' stroke='#fff'/>
+<circle cx='917.5999999999999' cy='401.2' r='9' fill='#ddd' stroke='#444' stroke-width='2'/>
+<rect x='900.5999999999999' y='377.2' width='34' height='13' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='917.6' y='387.2' font-size='10.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VIN+</text>
+<circle cx='917.5999999999999' cy='439.6' r='9' fill='#ddd' stroke='#444' stroke-width='2'/>
+<rect x='900.5999999999999' y='451.6' width='34' height='13' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='917.6' y='461.6' font-size='10.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>VIN−</text>
+<circle cx='1169.6' cy='401.2' r='9' fill='#ddd' stroke='#444' stroke-width='2'/>
+<rect x='1152.6' y='377.2' width='34' height='13' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='1169.6' y='387.2' font-size='10.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>IIN+</text>
+<circle cx='1169.6' cy='439.6' r='9' fill='#ddd' stroke='#444' stroke-width='2'/>
+<rect x='1152.6' y='451.6' width='34' height='13' rx='2' fill='#fff' fill-opacity='.93'/>
+<text x='1169.6' y='461.6' font-size='10.5' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>IIN−</text>
+<circle cx='848.0' cy='142.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='848.0' y='145.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
+<circle cx='848.0' cy='166.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='848.0' y='169.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>2</text>
+<circle cx='848.0' cy='622.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='848.0' y='625.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>3</text>
+<circle cx='848.0' cy='646.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='848.0' y='649.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
+<circle cx='500.0' cy='286.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='500.0' y='289.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
+<circle cx='524.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='524.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
+<circle cx='170.0' cy='310.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='170.0' y='313.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>7</text>
 <circle cx='140.0' cy='214.0' r='8.5' fill='#fff' stroke='#333'/>
 <text x='140.0' y='217.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>8</text>
-<circle cx='188.0' cy='478.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='188.0' y='481.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>9</text>
-<circle cx='164.0' cy='574.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='164.0' y='577.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
-<circle cx='1004.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1004.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>11</text>
-<circle cx='1028.0' cy='214.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1028.0' y='217.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>12</text>
-<circle cx='1112.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1112.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>13</text>
-<circle cx='1148.0' cy='214.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1148.0' y='217.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>14</text>
-<circle cx='1112.0' cy='574.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1112.0' y='577.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>15</text>
-<circle cx='1148.0' cy='586.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1148.0' y='589.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>16</text>
-<circle cx='764.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='764.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>17</text>
-<circle cx='1388.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1388.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>18</text>
-<circle cx='1084.2' cy='394.5' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1084.2' y='398.3' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>19</text>
-<circle cx='716.0' cy='586.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='716.0' y='589.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
+<circle cx='164.0' cy='478.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='164.0' y='481.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>9</text>
+<circle cx='140.0' cy='574.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='140.0' y='577.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
+<circle cx='980.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='980.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>11</text>
+<circle cx='1016.0' cy='214.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='1016.0' y='217.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>12</text>
+<circle cx='1100.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='1100.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>13</text>
+<circle cx='1124.0' cy='214.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='1124.0' y='217.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>14</text>
+<circle cx='1100.0' cy='574.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='1100.0' y='577.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>15</text>
+<circle cx='1124.0' cy='586.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='1124.0' y='589.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>16</text>
+<circle cx='740.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='740.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>17</text>
+<circle cx='1364.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='1364.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>18</text>
+<circle cx='1060.2' cy='394.5' r='8.5' fill='#fff' stroke='#333'/>
+<text x='1060.2' y='398.3' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>19</text>
+<circle cx='704.0' cy='586.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='704.0' y='589.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
+<circle cx='500.0' cy='394.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='500.0' y='397.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>21</text>
+<circle cx='644.0' cy='286.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='644.0' y='289.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>22</text>
 <circle cx='524.0' cy='394.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='524.0' y='397.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>21</text>
-<circle cx='668.0' cy='286.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='668.0' y='289.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>22</text>
-<circle cx='548.0' cy='394.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='548.0' y='397.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>23</text>
-<circle cx='730.4' cy='310.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='730.4' y='313.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>24</text>
-<circle cx='620.0' cy='430.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='620.0' y='433.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>25</text>
-<circle cx='759.2' cy='454.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='759.2' y='457.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>26</text>
-<circle cx='850.4' cy='478.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='850.4' y='481.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>27</text>
-<circle cx='476.0' cy='502.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='476.0' y='505.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>28</text>
-<circle cx='644.0' cy='526.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='644.0' y='529.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>29</text>
-<circle cx='656.0' cy='334.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='656.0' y='337.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
-<circle cx='716.0' cy='466.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='716.0' y='469.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>31</text>
+<text x='524.0' y='397.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>23</text>
+<circle cx='706.4' cy='310.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='706.4' y='313.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>24</text>
+<circle cx='596.0' cy='430.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='596.0' y='433.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>25</text>
+<circle cx='735.2' cy='454.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='735.2' y='457.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>26</text>
+<circle cx='826.4' cy='478.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='826.4' y='481.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>27</text>
+<circle cx='452.0' cy='502.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='452.0' y='505.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>28</text>
+<circle cx='620.0' cy='526.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='620.0' y='529.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>29</text>
+<circle cx='632.0' cy='334.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='632.0' y='337.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
+<circle cx='692.0' cy='466.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='692.0' y='469.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>31</text>
 <text x='40.0' y='698.8' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>Wires, in this order (length in 0.1 inch)</text>
 <line x1='66' x2='90' y1='720.8' y2='720.8' stroke='#f57c00' stroke-width='7' stroke-linecap='round'/>
 <text x='56.0' y='724.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>1</text>
@@ -1210,147 +1210,147 @@
 <line x1='66' x2='90' y1='804.8' y2='804.8' stroke='#d32f2f' stroke-width='7' stroke-linecap='round'/>
 <text x='56.0' y='808.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
 <text x='116.0' y='808.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>2</text>
-<text x='128.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>b5 → b3</text>
+<text x='128.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>b15 → b17</text>
 <text x='265.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
 <line x1='66' x2='90' y1='825.8' y2='825.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='56.0' y='829.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
 <text x='116.0' y='829.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='128.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a3 → top − 3</text>
+<text x='128.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a17 → top − 17</text>
 <text x='265.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND to top −</text>
-<line x1='66' x2='90' y1='846.8' y2='846.8' stroke='#1e6fd9' stroke-width='7' stroke-linecap='round'/>
+<line x1='66' x2='90' y1='846.8' y2='846.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='56.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>7</text>
-<text x='116.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
-<text x='128.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>c8 → c2</text>
+<text x='116.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
+<text x='128.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>c6 → c1</text>
 <text x='265.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>3V3</text>
 <line x1='66' x2='90' y1='867.8' y2='867.8' stroke='#e8bd00' stroke-width='7' stroke-linecap='round'/>
 <text x='56.0' y='871.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>8</text>
 <text x='116.0' y='871.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
-<text x='128.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a2 → top + 2</text>
+<text x='128.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a1 → top + 1</text>
 <text x='265.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>3V3 to top +</text>
 <line x1='66' x2='90' y1='888.8' y2='888.8' stroke='#d32f2f' stroke-width='7' stroke-linecap='round'/>
 <text x='56.0' y='892.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>9</text>
 <text x='116.0' y='892.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>2</text>
-<text x='128.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>h5 → h3</text>
+<text x='128.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>h3 → h1</text>
 <text x='265.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
 <line x1='66' x2='90' y1='909.8' y2='909.8' stroke='#e8bd00' stroke-width='7' stroke-linecap='round'/>
 <text x='56.0' y='913.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
 <text x='116.0' y='913.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
-<text x='128.0' y='913.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j3 → bottom − 3</text>
+<text x='128.0' y='913.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j1 → bottom − 1</text>
 <text x='265.0' y='913.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND to bottom −</text>
 <line x1='66' x2='90' y1='930.8' y2='930.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='56.0' y='934.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>11</text>
 <text x='116.0' y='934.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='128.0' y='934.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a38 → top − 38</text>
+<text x='128.0' y='934.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a36 → top − 36</text>
 <text x='265.0' y='934.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>MDE to GND</text>
 <line x1='456' x2='480' y1='720.8' y2='720.8' stroke='#e8bd00' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='724.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>12</text>
 <text x='506.0' y='724.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
-<text x='518.0' y='724.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a39 → top + 39</text>
+<text x='518.0' y='724.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a37 → top + 38</text>
 <text x='655.0' y='724.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>PON to 3V3</text>
 <line x1='456' x2='480' y1='741.8' y2='741.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='745.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>13</text>
 <text x='506.0' y='745.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='518.0' y='745.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a43 → top − 42</text>
+<text x='518.0' y='745.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a41 → top − 41</text>
 <text x='655.0' y='745.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
 <line x1='456' x2='480' y1='762.8' y2='762.8' stroke='#e8bd00' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='766.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>14</text>
 <text x='506.0' y='766.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
-<text x='518.0' y='766.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a44 → top + 44</text>
+<text x='518.0' y='766.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a42 → top + 42</text>
 <text x='655.0' y='766.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>VD+ to 3V3</text>
 <line x1='456' x2='480' y1='783.8' y2='783.8' stroke='#e8bd00' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='787.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>15</text>
 <text x='506.0' y='787.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>4</text>
-<text x='518.0' y='787.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j43 → bottom − 42</text>
+<text x='518.0' y='787.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j41 → bottom − 41</text>
 <text x='655.0' y='787.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND</text>
 <line x1='456' x2='480' y1='804.8' y2='804.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='808.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>16</text>
 <text x='506.0' y='808.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='518.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j44 → bottom + 44</text>
+<text x='518.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j42 → bottom + 42</text>
 <text x='655.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>VA+ to 5 V</text>
 <line x1='456' x2='480' y1='825.8' y2='825.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='829.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>17</text>
 <text x='506.0' y='829.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='518.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a28 → top − 28</text>
+<text x='518.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a26 → top − 26</text>
 <text x='655.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND for VIN</text>
 <line x1='456' x2='480' y1='846.8' y2='846.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>18</text>
 <text x='506.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='518.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a54 → top − 54</text>
+<text x='518.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>a52 → top − 52</text>
 <text x='655.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND for R2</text>
 <line x1='456' x2='480' y1='867.8' y2='867.8' stroke='#8c8c8c' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='871.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>19</text>
 <text x='506.0' y='871.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>8</text>
-<text x='518.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>g37 → e44</text>
+<text x='518.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>g35 → e42</text>
 <text x='655.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>RST to VD+ (3V3)</text>
 <line x1='456' x2='480' y1='888.8' y2='888.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='892.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
 <text x='506.0' y='892.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='518.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j26 → bottom + 26</text>
+<text x='518.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j24 → bottom + 25</text>
 <text x='655.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>5 V to bottom +</text>
 <line x1='456' x2='480' y1='909.8' y2='909.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='913.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>21</text>
 <text x='506.0' y='913.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='518.0' y='913.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>f16 → e20</text>
+<text x='518.0' y='913.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>f14 → e18</text>
 <text x='655.0' y='913.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>D2 (EOUT)</text>
 <line x1='456' x2='480' y1='930.8' y2='930.8' stroke='#d32f2f' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='934.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>22</text>
 <text x='506.0' y='934.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
-<text x='518.0' y='934.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>b20 → b40</text>
+<text x='518.0' y='934.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>b18 → b38</text>
 <text x='655.0' y='934.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>to EUT</text>
 <line x1='846' x2='870' y1='720.8' y2='720.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='724.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>23</text>
 <text x='896.0' y='724.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='908.0' y='724.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>f17 → e21</text>
+<text x='908.0' y='724.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>f15 → e19</text>
 <text x='1045.0' y='724.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>D1 (EDIR)</text>
 <line x1='846' x2='870' y1='741.8' y2='741.8' stroke='#d32f2f' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='745.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>24</text>
 <text x='896.0' y='745.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
-<text x='908.0' y='745.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>c21 → c41</text>
+<text x='908.0' y='745.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>c19 → c39</text>
 <text x='1045.0' y='745.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>to EIR</text>
 <line x1='846' x2='870' y1='762.8' y2='762.8' stroke='#d32f2f' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='766.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>25</text>
 <text x='896.0' y='766.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
-<text x='908.0' y='766.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>f18 → f38</text>
+<text x='908.0' y='766.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>f16 → f36</text>
 <text x='1045.0' y='766.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>D0 to CS</text>
 <line x1='846' x2='870' y1='783.8' y2='783.8' stroke='#f57c00' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='787.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>26</text>
 <text x='896.0' y='787.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
-<text x='908.0' y='787.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>g11 → g41</text>
+<text x='908.0' y='787.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>g9 → g39</text>
 <text x='1045.0' y='787.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>D5 to SLK</text>
 <line x1='846' x2='870' y1='804.8' y2='804.8' stroke='#f57c00' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='808.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>27</text>
 <text x='896.0' y='808.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
-<text x='908.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>h10 → h40</text>
+<text x='908.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>h8 → h38</text>
 <text x='1045.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>D6 to SDO</text>
 <line x1='846' x2='870' y1='825.8' y2='825.8' stroke='#7b4a2a' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='829.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>28</text>
 <text x='896.0' y='829.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
-<text x='908.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>i9 → i19</text>
+<text x='908.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>i7 → i17</text>
 <text x='1045.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>D7</text>
 <line x1='846' x2='870' y1='846.8' y2='846.8' stroke='#d32f2f' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>29</text>
 <text x='896.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>20</text>
-<text x='908.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j19 → j39</text>
+<text x='908.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>j17 → j37</text>
 <text x='1045.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>to SDI</text>
 <line x1='846' x2='870' y1='867.8' y2='867.8' stroke='#7b4a2a' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='871.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>30</text>
 <text x='896.0' y='871.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>10</text>
-<text x='908.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>d16 → d26</text>
+<text x='908.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>d14 → d24</text>
 <text x='1045.0' y='871.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>VU (5 V)</text>
 <line x1='846' x2='870' y1='888.8' y2='888.8' stroke='#1e6fd9' stroke-width='7' stroke-linecap='round'/>
 <text x='836.0' y='892.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>31</text>
 <text x='896.0' y='892.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
-<text x='908.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>e26 → i26</text>
+<text x='908.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>e24 → i24</text>
 <text x='1045.0' y='892.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>5 V, over 25-27</text>
 <text x='1210.0' y='698.8' font-size='14' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>After the boards are in</text>
-<text x='1210.0' y='724.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>R1 1k: top + 50 → a50</text>
-<text x='1210.0' y='745.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>R2 10 Ω: b50 → b54</text>
-<text x='1210.0' y='766.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>VIN+ → d28,  VIN− → e28 (both GND)</text>
-<text x='1210.0' y='787.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>IIN+ → c50,  IIN− → c54</text>
+<text x='1210.0' y='724.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>R1 1k: top + 48 → a48</text>
+<text x='1210.0' y='745.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>R2 10 Ω: b48 → b52</text>
+<text x='1210.0' y='766.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>VIN+ → d26,  VIN− → e26 (both GND)</text>
+<text x='1210.0' y='787.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>IIN+ → c48,  IIN− → c52</text>
 <text x='1210.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>This puts about +33 mV on the current input.</text>
-<text x='1210.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Zero: IIN+ to d54.</text>
-<text x='1210.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Reverse: swap c50 and c54.</text>
-<text x='40.0' y='974.8' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Needed: 2× length 2,  4× length 3,  5× length 4,  9× length 5,  2× length 6,  1× length 8,  2× length 10,  4× length 20,  2× length 30.</text>
+<text x='1210.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Zero: IIN+ to d52.</text>
+<text x='1210.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Reverse: swap c48 and c52.</text>
+<text x='40.0' y='974.8' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Needed: 2× length 2,  4× length 3,  5× length 4,  10× length 5,  1× length 6,  1× length 8,  2× length 10,  4× length 20,  2× length 30.</text>
 <text x='40.0' y='992.8' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Under the NodeMCU nothing lies on top of anything else; wires leave at the short ends, because the plastic of the pin headers closes off the long sides.</text>
 <text x='40.0' y='1010.8' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Lay 19 before 25 and 26, and 20 before 29: the later ones go over it. 31 goes over 25, 26 and 27. The outlines of the boards are estimates; the pin positions count.</text>
 </svg>
