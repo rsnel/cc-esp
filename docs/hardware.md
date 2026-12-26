@@ -14,6 +14,10 @@ and that no wires cross under the NodeMCU.
 Top + rail: 3.3 V. Bottom + rail: 5 V (from VU, later from the DC-DC converter).
 Both − rails: GND.
 
+Holes are named as on this breadboard: A–E are numbered −1 to 61 from left to
+right, F–J 61 to −1. The hole right below E28 is F32 (together 60). The rails use
+the numbers next to them.
+
 ## Parts
 
 * NodeMCU v3 and the CS5460A breakout (4.096 MHz crystal), with pin headers
@@ -29,7 +33,7 @@ Both − rails: GND.
   modules that connection had to be cut. Measure between the two pins with
   nothing connected: a short means 5 V would reach the 3.3 V rail and the
   ESP8266.
-* **The NodeMCU's pin rows are 11 holes apart** (columns a and j), and the
+* **The NodeMCU's pin rows are 11 holes apart** (rows A and J), and the
   labels on the board match the drawing. The position used for 5 V is **VU**. On
   a board without VU, leave out wire 30.
 
@@ -41,7 +45,7 @@ Both − rails: GND.
 * Lay the wires in the order of the list, but 31 before 25. Short wires lie
   flat and the long ones, which have room to bend, go over them: 19 under 25
   and 26, 20 under 29, 31 under 25, 26 and 27.
-* The USB connector sits a few mm inside the edge of the breadboard. Try the
+* The USB connector sits about 9 mm inside the edge of the breadboard. Try the
   plug before laying the wires: a thick one may touch the breadboard.
 * The rails are bridged in the middle (1–4); not needed if yours run through.
 * RESET, MODE and PFMON are tied (wires 19, 11, 12): in the Fa(hr)rad the
@@ -54,14 +58,14 @@ Both − rails: GND.
 1. Before USB: no short between any of the three: 3.3 V (top +), 5 V (bottom +)
    and GND.
 2. With only the NodeMCU in place and USB connected: 3.3 V on the top +
-   rail, 4.5–5.5 V on the bottom + rail and at f46 (VA+).
+   rail, 4.5–5.5 V on the bottom + rail and at F14 (VA+).
 3. USB off, put the module in, connect the leads and resistors.
 
 ## Test program
 
     pio run -e cstest -t upload -t monitor
 
-`h` lists the commands. With IIN+ on c52 the input is 3.3 V · 10/1010 =
+`h` lists the commands. With IIN+ on C52 the input is 3.3 V · 10/1010 =
 **about 33 mV**. Full scale is ±50 mV.
 
 | step | do | expect |
@@ -69,9 +73,9 @@ Both − rails: GND.
 | 1 | start | `SPI test: 1000/1000 correct` |
 | 2 | leave it running | V 0.5000 and constant; Irms and Iavg about +33 mV |
 | 3 | watch the pulses | about 2.6 per second, all `+`; the two totals (E and EOUT) stay together |
-| 4 | swap IIN+ and IIN− (c52 ↔ c56) | Iavg about −33 mV, pulses counted as `-` |
-| 5 | IIN+ to d56, then `c` | the offset; Iavg around 0 afterwards |
-| 6 | IIN+ back to c52, then `v 0.25` | V 0.2500, Iavg unchanged, half as many pulses |
+| 4 | swap IIN+ and IIN− (C52 ↔ C56) | Iavg about −33 mV, pulses counted as `-` |
+| 5 | IIN+ to D56, then `c` | the offset; Iavg around 0 afterwards |
+| 6 | IIN+ back to C52, then `v 0.25` | V 0.2500, Iavg unchanged, half as many pulses |
 
 * Step 6 shows that the forced voltage enters the energy calculation, which is
   what method 1 depends on.

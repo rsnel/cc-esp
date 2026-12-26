@@ -17,15 +17,17 @@
 #    CS5460A module there is room for it, as in the Fa(hr)rad), and none runs
 #    through a header (its plastic closes off the side).
 #
-# View: row 1 on the left, a on top (NodeMCU: USB on the left).
+# View: A on top, USB on the left.  The script counts all columns from left to
+# right, -1..61.  The breadboard does so for A-E only; F-J are numbered the
+# other way, so what is printed there is 60 - column (see nice()).
 
 import sys
 
 WIRES = "--wires" in sys.argv[1:]
 P = 24
-NCOL = 60
-X0, Y0 = 92, 262
-W, H = X0 + 62 * P + 60, 1050
+CMIN, CMAX = -1, 61
+X0, Y0 = 150, 262
+W, H = X0 + 62 * P + 72, 1050
 
 # y in 0.1 inch; rails: TM/TP = top minus/plus, BM/BP = bottom minus/plus
 RY = {"TM": -5, "TP": -4, "BM": 15, "BP": 16}
@@ -181,7 +183,7 @@ used = {}
 
 def use(h, what):
 	r, c = split(h)
-	if len(r) == 2 and c not in RAILCOLS or not 1 <= c <= NCOL:
+	if len(r) == 2 and c not in RAILCOLS or not CMIN <= c <= CMAX:
 		fail(f"no hole at {h}")
 	if h in used:
 		fail(f"hole {h} used twice: {used[h]} and {what}")
@@ -311,17 +313,18 @@ e(f"<rect width='{W}' height='{H}' fill='white'/>")
 text(40, 36, "cc-esp: CS5460A test setup, " + ("step 1: wires only, before the "
      "boards go in" if WIRES else "NodeMCU v3 and CS5460A on a full-size "
      "breadboard"), 20, weight="bold")
-text(40, 58, "Seen from above, number 1 and USB on the left. If your board "
-     "has j on top, read a–j as j–a: the positions count, not the letters.", 12, color="#444")
+text(40, 58, "Seen from above. A–E are numbered from left to right, F–J from right "
+     "to left, so a column has two numbers. The rails use the numbers next to "
+     "them.", 12, color="#444")
 text(40, 96, "New breakout: first check that VD+ and VA+ are NOT connected on it. "
      "If they are, 5 V reaches the ESP8266.", 13, color=RED, weight="bold")
 text(40, 76, "Top + rail is 3.3 V, bottom + rail is 5 V, both − rails are GND. "
      "Wire colours follow the length, as in a set of preformed wires: red does not mean 5 V.", 12, color="#444")
 
 # breadboard
-e(f"<rect x='{X(-.2)}' y='{Y(-6)}' width='{61.4 * P}' height='{23 * P}' rx='8' "
+e(f"<rect x='{X(-2.2)}' y='{Y(-6)}' width='{64.4 * P}' height='{23 * P}' rx='8' "
   f"fill='#f3f1ea' stroke='#c9c4b5' stroke-width='2'/>")
-e(f"<rect x='{X(-.2)}' y='{Y(5)}' width='{61.4 * P}' height='{P}' "
+e(f"<rect x='{X(-2.2)}' y='{Y(5)}' width='{64.4 * P}' height='{P}' "
   f"fill='#e2ded2'/>")
 for r, lab, col, dy in (("TM", "− GND", BLU, -.5), ("TP", "+ 3V3", RED, .5),
 			("BM", "− GND", BLU, -.5), ("BP", "+ 5V", RED, .5)):
@@ -329,18 +332,24 @@ for r, lab, col, dy in (("TM", "− GND", BLU, -.5), ("TP", "+ 3V3", RED, .5),
 	for a, b in ((.6, 29.5), (30.5, 59.4)):
 		e(f"<line x1='{X(a)}' x2='{X(b)}' y1='{y + dy * P}' "
 		  f"y2='{y + dy * P}' stroke='{col}' stroke-width='1.6'/>")
-	text(X(-.5), y + 4, lab, 11, "end", col, "bold")
+	text(X(-2.5), y + 4, lab, 11, "end", col, "bold")
 	for c in RAILCOLS:
 		e(f"<rect x='{X(c) - 3}' y='{y - 3}' width='6' height='6' "
 		  f"fill='#7d7768'/>")
 for r in "abcdefghij":
-	text(X(60.8), Y(RY[r]) + 4, r, 10, "middle", "#777")
-	for c in range(1, NCOL + 1):
+	for x in (-1.8, 61.8):
+		text(X(x), Y(RY[r]) + 4, r.upper(), 10, "middle", "#777")
+	for c in range(CMIN, CMAX + 1):
 		e(f"<rect x='{X(c) - 3}' y='{Y(RY[r]) - 3}' width='6' height='6' "
 		  f"fill='#7d7768'/>")
-for c in [1] + list(range(5, NCOL + 1, 5)):
-	for y in (-2.2, 13.6):
-		text(X(c), Y(y) + 4, str(c), 10, "middle", "#777")
+for c in [CMIN] + list(range(5, 60, 5)) + [CMAX]:
+	# next to a wire to the rail instead of behind it
+	wired = [used.get(f"{r}{k}", "").startswith("wire")
+		 for r in "aj" for k in (c, c + 1)]
+	t, b = (0 if not here else -.65 if right else .62
+		for here, right in (wired[:2], wired[2:]))
+	text(X(c + t), Y(-2.2) + 4, str(c), 10, "middle", "#777")
+	text(X(c + b), Y(13.6) + 4, str(60 - c), 10, "middle", "#777")
 
 # 31 lies under the long wires 25-27
 for n, pts, k, d in sorted(wires, key=lambda w: w[0] != 31):
@@ -416,7 +425,7 @@ if not WIRES:
 		e(f"<rect x='{cx - w / 2}' y='{cy - h / 2}' width='{w}' "
 		  f"height='{h}' rx='6' fill='#e8cf9b' stroke='#8a6d3b'/>")
 		if x1 == x2:
-			text(cx - 13, cy - 8, lab, 12, "end", weight="bold")
+			text(cx + 13, cy + 4, lab, 12, weight="bold")
 		else:
 			text(cx, cy - 12, lab, 12, "middle", weight="bold")
 	# leads over the top
@@ -450,9 +459,12 @@ text(40, ty, "Wires (length in 0.1 inch); lay them in this order, but 31 before 
 
 
 def nice(h):
+	"""name of a hole as printed on the breadboard"""
 	r, c = split(h)
+	if r in ("BM", "BP") or r in "fghij":
+		c = 60 - c
 	return {"TM": "top −", "TP": "top +", "BM": "bottom −",
-		"BP": "bottom +"}[r] + f" {c}" if len(r) == 2 else h
+		"BP": "bottom +"}[r] + f" {c}" if len(r) == 2 else f"{r.upper()}{c}"
 
 
 rows = 11
@@ -472,12 +484,12 @@ x, y = 40 + 3 * 390 - 0, ty
 if W > x + 300:
 	text(x, y, "After the boards are in", 14, weight="bold")
 	for i, s in enumerate((
-			"R1 1k: top + 52 → a52", "R2 10 Ω: b52 → b56",
-			"VIN+ → d33,  VIN− → e33 (both GND)",
-			"IIN+ → c52,  IIN− → c56",
+			"R1 1k: top + 52 → A52", "R2 10 Ω: B52 → B56",
+			"VIN+ → D33,  VIN− → E33 (both GND)",
+			"IIN+ → C52,  IIN− → C56",
 			"This puts about +33 mV on the current input.",
-			"Zero: IIN+ to d56.",
-			"Reverse: swap c52 and c56.")):
+			"Zero: IIN+ to D56.",
+			"Reverse: swap C52 and C56.")):
 		text(x, y + 26 + i * 21, s, 12)
 need = {}
 for _, _, k, _ in wires:
