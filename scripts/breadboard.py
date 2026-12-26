@@ -12,8 +12,10 @@
 # The script fails unless
 #  - the wiring forms exactly the nets in EXPECT,
 #  - no hole is used twice,
-#  - under the boards no wire crosses or touches another wire, pin or foot, and
-#    none passes through a header (its plastic closes off the side).
+#  - every wire is straight and has a length from LENGTHS (preformed wires),
+#  - under the NodeMCU no wire lies on top of another wire or foot (under the
+#    CS5460A module there is room for it, as in the Fa(hr)rad), and none runs
+#    through a header (its plastic closes off the side).
 #
 # View: row 1 on the left, a on top (NodeMCU: USB on the left).
 
@@ -23,7 +25,7 @@ WIRES = "--wires" in sys.argv[1:]
 P = 24
 NCOL = 60
 X0, Y0 = 92, 262
-W, H = X0 + 62 * P + 60, 975
+W, H = X0 + 62 * P + 60, 1050
 
 # y in 0.1 inch; rails: TM/TP = top minus/plus, BM/BP = bottom minus/plus
 RY = {"TM": -5, "TP": -4, "BM": 15, "BP": 16}
@@ -32,8 +34,17 @@ for i, r in enumerate("abcdefghij"):
 RAILCOLS = [c for s in (1, 7, 13, 19, 25, 32, 38, 44, 50, 56)
 	    for c in range(s, s + 5)]
 
-RED, ORA, BLK, BLU, GRN, YEL, PUR, WHT, BRN = ("#d32f2f", "#f57c00", "#222",
-	"#1e6fd9", "#2e9e44", "#e0b400", "#7b4fc4", "#fafafa", "#7b4a2a")
+LENGTHS = list(range(1, 11)) + [20, 30, 40, 50]	# in 0.1 inch
+SLACK = .15		# a slightly slanted wire is a little longer
+RED, BLK, BLU, GRN = "#d32f2f", "#222", "#1e6fd9", "#2e9e44"
+# preformed wires: resistor colour of the length; 10 20 30 40 50 start again
+CODE = {1: ("brown", "#7b4a2a"), 2: ("red", RED), 3: ("orange", "#f57c00"),
+	4: ("yellow", "#e8bd00"), 5: ("green", GRN), 6: ("blue", BLU),
+	7: ("purple", "#7b4fc4"), 8: ("grey", "#8c8c8c"),
+	9: ("white", "#fafafa")}
+for i in range(1, 6):
+	CODE[10 * i] = CODE[i]
+WHT = CODE[9][1]
 
 
 def split(h):
@@ -57,7 +68,7 @@ def node(h):
 
 # ------------------------------------------------------------------ boards
 N = 4		# first column of the NodeMCU
-M = 33		# first column of the CS5460A module
+M = 37		# first column of the CS5460A module
 MCU_T = ["VIN", "G", "RST", "EN", "3V", "G", "SK", "S0", "SC", "S1", "S2", "S3",
 	 "VU", "G", "A0"]
 MCU_B = ["3V", "G", "TX", "RX", "D8", "D7", "D6", "D5", "G", "3V", "D4", "D3",
@@ -80,46 +91,60 @@ PAD = {"VIN+": (M - 1.6, 5.8), "VIN-": (M - 1.6, 7.4),
        "IIN+": (M + 8.9, 5.8), "IIN-": (M + 8.9, 7.4)}
 
 # ------------------------------------------------------------------ wires
-wires = []	# (number, points, colour, description)
+wires = []	# (number, (hole, hole), length, description)
 
 
-def wire(color, desc, *pts):
-	wires.append((len(wires) + 1, pts, color, desc))
+def wire(desc, a, b):
+	(x1, y1), (x2, y2) = pos(a), pos(b)
+	d = ((x2 - x1) ** 2 + (y2 - y1) ** 2) ** .5
+	n = min(LENGTHS, key=lambda k: abs(k - d))
+	if abs(n - d) > SLACK:
+		sys.exit(f"breadboard: {a}-{b} is {d:.2f} long, no such wire")
+	wires.append((len(wires) + 1, (a, b), n, desc))
 
 
-wire(BLK, "GND to top −", f"b{N + 1}", (3, 1), "TM3")
-wire(ORA, "3V3 to top +", f"c{N + 4}", (2, 2), "TP2")
-wire(BLK, "GND to bottom −", f"h{N + 1}", (2, 9), "BM2")
-wire(ORA, "3V3 to bottom +", f"i{N}", (3, 10), "BP3")
-wire(RED, "5 V: VU to VA+", f"c{N + 12}", (M + 11, 2), (M + 11, 7), f"f{M + 7}")
-wire(PUR, "D2 to EUT (EOUT)", f"f{N + 12}", (N + 12, 5), (M + 3, 5), f"e{M + 3}")
-wire(WHT, "D1 to EIR (EDIR)", f"f{N + 13}", (N + 13, 6), (M + 4, 6), f"e{M + 4}")
-wire(YEL, "D0 to CS", f"f{N + 14}", f"f{M + 1}")
-wire(BLU, "D5 to SLK", f"g{N + 7}", f"g{M + 4}")
-wire(GRN, "D6 to SDO", f"h{N + 6}", f"h{M + 3}")
-wire(ORA, "RST to 3V3", f"j{M}", f"BP{M}")
-wire(BRN, "D7 to SDI", f"i{N + 5}", (M - 6, 10), (M - 5, 12), (M + 2, 12),
-     f"j{M + 2}")
-wire(BLK, "MDE to GND", f"a{M + 1}", f"TM{M + 1}")
-wire(ORA, "PON to 3V3", f"a{M + 2}", f"TP{M + 2}")
-wire(BLK, "GND", f"a{M + 6}", f"TM{M + 6}")
-wire(ORA, "VD+ to 3V3", f"a{M + 7}", f"TP{M + 7}")
-wire(BLK, "GND", f"j{M + 6}", f"BM{M + 6}")
-for rail, col in (("TM", BLK), ("TP", ORA), ("BM", BLK), ("BP", ORA)):
-	wire(col, "rail bridge", f"{rail}29", f"{rail}32")
-wire(BLK, "GND for VIN", "a28", "TM28")
-wire(BLK, "GND for R2", "a51", "TM51")
-NFLAT = len(wires)
+# rails
+for r in ("TM", "TP", "BM", "BP"):
+	wire("rail bridge", f"{r}29", f"{r}32")
+wire("GND", f"b{N + 1}", "b3")
+wire("GND to top −", "a3", "TM3")
+wire("3V3", f"c{N + 4}", "c2")
+wire("3V3 to top +", "a2", "TP2")
+wire("GND", f"h{N + 1}", "h3")
+wire("GND to bottom −", "j3", "BM3")
+# module, short wires
+wire("MDE to GND", f"a{M + 1}", f"TM{M + 1}")
+wire("PON to 3V3", f"a{M + 2}", f"TP{M + 2}")
+wire("GND", f"a{M + 6}", f"TM{M + 5}")
+wire("VD+ to 3V3", f"a{M + 7}", f"TP{M + 7}")
+wire("GND", f"j{M + 6}", f"BM{M + 5}")
+wire("VA+ to 5 V", f"j{M + 7}", f"BP{M + 7}")
+wire("GND for VIN", "a28", "TM28")
+wire("GND for R2", "a54", "TM54")
+wire("RST to VD+ (3V3)", f"g{M}", f"e{M + 7}")
+wire("5 V to bottom +", "j26", "BP26")
+# signals
+wire("D2 (EOUT)", f"f{N + 12}", f"e{N + 16}")
+wire("to EUT", f"b{N + 16}", f"b{M + 3}")
+wire("D1 (EDIR)", f"f{N + 13}", f"e{N + 17}")
+wire("to EIR", f"c{N + 17}", f"c{M + 4}")
+wire("D0 to CS", f"f{N + 14}", f"f{M + 1}")
+wire("D5 to SLK", f"g{N + 7}", f"g{M + 4}")
+wire("D6 to SDO", f"h{N + 6}", f"h{M + 3}")
+wire("D7", f"i{N + 5}", f"i{N + 15}")
+wire("to SDI", f"j{N + 15}", f"j{M + 2}")
+wire("VU (5 V)", f"d{N + 12}", "d26")
+wire("5 V, over 25-27", "e26", "i26")
 
-parts = {"R1": ("TP47", "a47", "R1 1k"), "R2": ("b47", "b51", "R2 10 Ω")}
+parts = {"R1": ("TP50", "a50", "R1 1k"), "R2": ("b50", "b54", "R2 10 Ω")}
 # leads from the module's screw terminals / pads, over the top
-leads = [("VIN+", "b28", BLK), ("VIN-", "d28", BLK),
-	 ("IIN+", "c47", GRN), ("IIN-", "c51", BLK)]
+leads = [("VIN+", "d28", BLK), ("VIN-", "e28", BLK),
+	 ("IIN+", "c50", GRN), ("IIN-", "c54", BLK)]
 
 # ------------------------------------------------------------------ net check
 EXPECT = {
 	"GND": {"U1.G@a5", "U1.G@a9", "U1.G@a17", "U1.G@j5", "U1.G@j12",
-		"U2.MDE", "U2.GND@d38", "U2.GND@d39", "U2.GND@i39",
+		"U2.MDE", "U2.GND@d42", "U2.GND@d43", "U2.GND@i43",
 		"R2.2", "U2.VIN+", "U2.VIN-", "U2.IIN-"},
 	"3V3": {"U1.3V@a8", "U1.3V@j4", "U1.3V@j13", "U2.PON", "U2.VD+", "U2.RST",
 		"R1.1"},
@@ -200,7 +225,7 @@ if gotsets != want:
 		print("missing net:", sorted(s), file=sys.stderr)
 	fail("wiring does not match the nets")
 for rail, pin in (("TM", "U1.G@j5"), ("BM", "U1.G@j5"), ("TP", "U1.3V@j4"),
-		  ("BP", "U1.3V@j4")):
+		  ("BP", "U1.VU@a16")):
 	for half in "LR":
 		if find(rail + half) != find(at[pin]):
 			fail(f"rail {rail}{half} not connected")
@@ -220,12 +245,12 @@ def inside(q, b):
 
 
 flat = [(n, list(samples(p)), p) for n, p, _, _ in wires]
-for u, b in BODY.items():
+for u, b in (("U1", BODY["U1"]),):
 	low = [(n, [q for q in s if inside(q, b)], p) for n, s, p in flat]
 	for i, (n1, s1, _) in enumerate(low):
 		for n2, s2, _ in low[i + 1:]:
 			for q in s1:
-				if any(abs(q[0] - r[0]) + abs(q[1] - r[1]) < .85
+				if any(((q[0] - r[0]) ** 2 + (q[1] - r[1]) ** 2) ** .5 < .58
 				       for r in s2):
 					fail(f"wires {n1} and {n2} touch under {u} "
 					     f"at {q}")
@@ -233,11 +258,11 @@ for u, b in BODY.items():
 			if what == f"wire {n1}" or not inside(pos(h), b):
 				continue
 			x, y = pos(h)
-			if any(abs(q[0] - x) + abs(q[1] - y) < .85 for q in s1):
+			if any(((q[0] - x) ** 2 + (q[1] - y) ** 2) ** .5 < .58 for q in s1):
 				fail(f"wire {n1} touches {what} in {h} under {u}")
 for u, y, x0, x1 in HEADERS:
 	for n, s, _ in flat:
-		if any(abs(q[1] - y) < .5 and x0 - .3 < q[0] < x1 + .3 for q in s):
+		if any(abs(q[1] - y) < .75 and x0 - .3 < q[0] < x1 + .3 for q in s):
 			fail(f"wire {n} runs through a header of {u}")
 
 # ------------------------------------------------------------------ drawing
@@ -290,8 +315,8 @@ text(40, 58, "Seen from above, number 1 and USB on the left. If your board "
      "has j on top, read a–j as j–a: the positions count, not the letters.", 12, color="#444")
 text(40, 96, "New breakout: first check that VD+ and VA+ are NOT connected on it. "
      "If they are, 5 V reaches the ESP8266.", 13, color=RED, weight="bold")
-text(40, 76, "Both + rails carry 3.3 V, both − rails are GND. There is no 5 V "
-     "rail: 5 V runs only through wire 5.", 12, color="#444")
+text(40, 76, "Top + rail is 3.3 V, bottom + rail is 5 V, both − rails are GND. "
+     "Wire colours follow the length, as in a set of preformed wires: red does not mean 5 V.", 12, color="#444")
 
 # breadboard
 e(f"<rect x='{X(-.2)}' y='{Y(-6)}' width='{61.4 * P}' height='{23 * P}' rx='8' "
@@ -299,7 +324,7 @@ e(f"<rect x='{X(-.2)}' y='{Y(-6)}' width='{61.4 * P}' height='{23 * P}' rx='8' "
 e(f"<rect x='{X(-.2)}' y='{Y(5)}' width='{61.4 * P}' height='{P}' "
   f"fill='#e2ded2'/>")
 for r, lab, col, dy in (("TM", "− GND", BLU, -.5), ("TP", "+ 3V3", RED, .5),
-			("BM", "− GND", BLU, -.5), ("BP", "+ 3V3", RED, .5)):
+			("BM", "− GND", BLU, -.5), ("BP", "+ 5V", RED, .5)):
 	y = Y(RY[r])
 	for a, b in ((.6, 29.6), (31.4, 60.4)):
 		e(f"<line x1='{X(a)}' x2='{X(b)}' y1='{y + dy * P}' "
@@ -317,8 +342,8 @@ for c in [1] + list(range(5, NCOL + 1, 5)):
 	for y in (-2.2, 13.6):
 		text(X(c), Y(y) + 4, str(c), 10, "middle", "#777")
 
-for n, pts, col, d in wires:
-	path(pts, col)
+for n, pts, k, d in wires:
+	path(pts, CODE[k][1])
 
 
 # boards
@@ -411,18 +436,15 @@ if not WIRES:
 		text(X(x), ly, p.replace("-", "−"), 10.5, "middle", weight="bold")
 
 # wire numbers, at a visible spot
-SPOT = {1: (3, -2.4), 2: (2, -3), 3: (2, 13), 4: (3, 14.2), 5: (25.5, 2),
-	6: (24.2, 5), 7: (25.6, 6), 8: (24.2, 7), 9: (25.6, 8), 10: (24.2, 9),
-	11: (33, 14.2), 12: (25.6, 10), 13: (34, -2.9), 14: (35, -3.1),
-	15: (39, -2.9), 16: (40, -3.1), 17: (39, 13.2), 18: (30.5, -5),
-	19: (30.5, -4), 20: (30.5, 15), 21: (30.5, 16), 22: (28, -2.9),
-	23: (51, -2.9)}
-for n, *_ in wires:
-	badge(*SPOT[n], n)
+SPOT = {5: .5, 7: .75, 9: .5, 19: .62, 21: .5, 23: .5, 22: .2, 24: .28, 25: .2,
+	26: .56, 27: .72, 28: .7, 29: .2, 30: .75, 31: .75}	# fraction of the length
+for n, (a, b), *_ in wires:
+	(x1, y1), (x2, y2), t = pos(a), pos(b), SPOT.get(n, .5)
+	badge(x1 + (x2 - x1) * t, y1 + (y2 - y1) * t, n)
 
 # list of wires
 ty = Y(18.2)
-text(40, ty, "Wires, in this order (solid wire, flat on the board)", 14,
+text(40, ty, "Wires, in this order (length in 0.1 inch)", 14,
      weight="bold")
 
 
@@ -432,42 +454,42 @@ def nice(h):
 		"BP": "bottom +"}[r] + f" {c}" if len(r) == 2 else h
 
 
-names = {RED: "red", ORA: "orange", BLK: "black", BLU: "blue", GRN: "green",
-	 YEL: "yellow", PUR: "purple", WHT: "white", BRN: "brown"}
-rows = 8
-for i, (n, pts, col, d) in enumerate(wires):
+rows = 11
+for i, (n, pts, k, d) in enumerate(wires):
 	x, y = 40 + (i // rows) * 390, ty + 26 + (i % rows) * 21
+	col = CODE[k][1]
 	e(f"<line x1='{x + 26}' x2='{x + 50}' y1='{y - 4}' y2='{y - 4}' "
-	  f"stroke='{'#777' if col == WHT else col}' stroke-width='7' "
-	  f"stroke-linecap='round'/>")
-	if col == WHT:
-		e(f"<line x1='{x + 26}' x2='{x + 50}' y1='{y - 4}' y2='{y - 4}' "
-		  f"stroke='#fff' stroke-width='5' stroke-linecap='round'/>")
+	  f"stroke='{col}' stroke-width='7' stroke-linecap='round'/>")
 	text(x + 16, y, str(n), 12, "end", weight="bold")
+	text(x + 76, y, str(k), 12, "end", weight="bold")
 	a, b = nice(pts[0]), nice(pts[-1])
 	if d == "rail bridge":
 		b = b.split()[-1]
-	text(x + 60, y, f"{a} → {b}", 12, weight="bold")
-	text(x + 205, y, d, 12)
+	text(x + 88, y, f"{a} → {b}", 12, weight="bold")
+	text(x + 225, y, d, 12)
 x, y = 40 + 3 * 390 - 0, ty
 if W > x + 300:
 	text(x, y, "After the boards are in", 14, weight="bold")
 	for i, s in enumerate((
-			"R1 1k: top + 47 → a47", "R2 10 Ω: b47 → b51",
-			"VIN+ → b28,  VIN− → d28 (both GND)",
-			"IIN+ → c47,  IIN− → c51",
+			"R1 1k: top + 50 → a50", "R2 10 Ω: b50 → b54",
+			"VIN+ → d28,  VIN− → e28 (both GND)",
+			"IIN+ → c50,  IIN− → c54",
 			"This puts about +33 mV on the current input.",
-			"Zero: IIN+ to d51.",
-			"Reverse: swap c47 and c51.")):
+			"Zero: IIN+ to d54.",
+			"Reverse: swap c50 and c54.")):
 		text(x, y + 26 + i * 21, s, 12)
+need = {}
+for _, _, k, _ in wires:
+	need[k] = need.get(k, 0) + 1
 notes = (
-	"Under the NodeMCU nothing may cross: wires leave at the short ends only, "
-	"because the plastic of the pin headers closes off the long sides. Wires 5–10 "
-	"and 12 lie side by side, 6 and 7 in the centre groove.",
-	"Wire 12 crosses over wire 11, outside the module. The outlines of the boards "
-	"are estimates; the pin positions are what counts.",
+	"Needed: " + ",  ".join(f"{need[k]}× length {k}" for k in sorted(need)) + ".",
+	"Under the NodeMCU nothing lies on top of anything else; wires leave at the "
+	"short ends, because the plastic of the pin headers closes off the long sides.",
+	"Lay 19 before 25 and 26, and 20 before 29: the later ones go over it. "
+	"31 goes over 25, 26 and 27. The outlines of the boards are estimates; the "
+	"pin positions count.",
 )
 for i, s in enumerate(notes):
-	text(40, ty + 216 + i * 18, s, 12, color="#444")
+	text(40, ty + 276 + i * 18, s, 12, color="#444")
 e("</svg>")
 print("\n".join(out))
