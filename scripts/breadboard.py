@@ -134,7 +134,7 @@ wire("D6 to SDO", f"h{N + 6}", f"h{M + 3}")
 wire("D7", f"i{N + 5}", f"i{N + 15}")
 wire("to SDI", f"j{N + 15}", f"j{M + 2}")
 wire("VU (5 V)", f"d{N + 12}", "d28")
-wire("5 V, over 25-27", "e28", "i28")
+wire("5 V, lay before 25-27", "e28", "i28")
 
 parts = {"R1": ("TP52", "a52", "R1 1k"), "R2": ("b52", "b56", "R2 10 Ω")}
 # leads from the module's screw terminals / pads, over the top
@@ -342,7 +342,8 @@ for c in [1] + list(range(5, NCOL + 1, 5)):
 	for y in (-2.2, 13.6):
 		text(X(c), Y(y) + 4, str(c), 10, "middle", "#777")
 
-for n, pts, k, d in wires:
+# 31 lies under the long wires 25-27
+for n, pts, k, d in sorted(wires, key=lambda w: w[0] != 31):
 	path(pts, CODE[k][1])
 
 
@@ -437,14 +438,14 @@ if not WIRES:
 
 # wire numbers, at a visible spot
 SPOT = {5: .5, 7: .75, 9: .5, 19: .62, 21: .5, 23: .5, 22: .2, 24: .28, 25: .2,
-	26: .56, 27: .72, 28: .7, 29: .2, 30: .75, 31: .75}	# fraction of the length
+	26: .56, 27: .72, 28: .7, 29: .2, 30: .75, 31: .83}	# fraction of the length
 for n, (a, b), *_ in wires:
 	(x1, y1), (x2, y2), t = pos(a), pos(b), SPOT.get(n, .5)
 	badge(x1 + (x2 - x1) * t, y1 + (y2 - y1) * t, n)
 
 # list of wires
 ty = Y(18.2)
-text(40, ty, "Wires, in this order (length in 0.1 inch)", 14,
+text(40, ty, "Wires (length in 0.1 inch); lay them in this order, but 31 before 25", 14,
      weight="bold")
 
 
@@ -485,8 +486,8 @@ notes = (
 	"Needed: " + ",  ".join(f"{need[k]}× length {k}" for k in sorted(need)) + ".",
 	"Under the NodeMCU nothing lies on top of anything else; wires leave at the "
 	"short ends, because the plastic of the pin headers closes off the long sides.",
-	"Lay 19 before 25 and 26, and 20 before 29: the later ones go over it. "
-	"31 goes over 25, 26 and 27. The outlines of the boards are estimates; the "
+	"Short wires lie flat, long ones go over them: 19 under 25 and 26, 20 under "
+	"29, 31 under 25, 26 and 27. The outlines of the boards are estimates; the "
 	"pin positions count.",
 )
 for i, s in enumerate(notes):

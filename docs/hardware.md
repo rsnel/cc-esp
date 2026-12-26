@@ -38,8 +38,9 @@ Both − rails: GND.
 * Under the NodeMCU the wires leave at the short ends. The plastic of the pin
   headers rests on the breadboard and closes off the long sides, and there is no
   height for one wire on top of another.
-* Lay wires 1–31 in the order of the list. Wire 19 goes in before 25 and 26, and
-  20 before 29; wire 31 goes over 25, 26 and 27, between the two boards.
+* Lay the wires in the order of the list, but 31 before 25. Short wires lie
+  flat and the long ones, which have room to bend, go over them: 19 under 25
+  and 26, 20 under 29, 31 under 25, 26 and 27.
 * The USB connector sits a few mm inside the edge of the breadboard. Try the
   plug before laying the wires: a thick one may touch the breadboard.
 * The rails are bridged in the middle (1–4); not needed if yours run through.
