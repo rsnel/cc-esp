@@ -37,12 +37,12 @@ RAILCOLS = [c for s in (1, 7, 13, 19, 25, 32, 38, 44, 50, 56)
 LENGTHS = list(range(1, 11)) + [20, 30, 40, 50]	# in 0.1 inch
 SLACK = .15		# a slightly slanted wire is a little longer
 RED, BLK, BLU, GRN = "#d32f2f", "#222", "#1e6fd9", "#2e9e44"
-# preformed wires: resistor colour of the length; 10 20 30 40 50 start again
-CODE = {1: ("brown", "#7b4a2a"), 2: ("red", RED), 3: ("orange", "#f57c00"),
+# colours of Rik's set of preformed wires, by length
+CODE = {1: ("bare", "#c4c4c4"), 2: ("red", RED), 3: ("orange", "#f57c00"),
 	4: ("yellow", "#e8bd00"), 5: ("green", GRN), 6: ("blue", BLU),
 	7: ("purple", "#7b4fc4"), 8: ("grey", "#8c8c8c"),
-	9: ("white", "#fafafa")}
-for i in range(1, 6):
+	9: ("white", "#fafafa"), 10: ("brown", "#7b4a2a")}
+for i in range(2, 6):
 	CODE[10 * i] = CODE[i]
 WHT = CODE[9][1]
 
