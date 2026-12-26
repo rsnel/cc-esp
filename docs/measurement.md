@@ -4,6 +4,10 @@
 > [rsnel/faradfahrrad](https://github.com/rsnel/faradfahrrad) on 2026-12-25.
 > This copy is the one to keep up to date from now on.
 
+> Decided since: the board is an ESP8266 (NodeMCU v3), which has no PCNT. Where
+> this text counts EOUT with PCNT, read: an interrupt at a low pulse rate, see
+> [plan.md](plan.md).
+
 Plan for a small coulomb counter in a tap from the LiFePO4 battery bank (16s,
 10 batteries in parallel, three Sunny Island 6.0 inverters). The Sunny Islands
 measure their own Ah and the SoC estimator uses those values. Anything taken

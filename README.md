@@ -1,6 +1,6 @@
 # cc-esp: coulomb counter for a battery tap
 
-A small ESP32 + CS5460A Ah counter ("coulomb counter") for a tap from Rik's
+A small ESP8266 + CS5460A Ah counter ("coulomb counter") for a tap from Rik's
 LiFePO4 home battery bank (16s, 10 batteries in parallel, three SMA Sunny
 Island 6.0 inverters).
 
@@ -10,13 +10,15 @@ inverters is invisible to them, so the tap gets its own counter. It publishes a
 running Ah total over MQTT, and the estimator adds it as an extra discharge
 term.
 
-Status: **planning**. Nothing is built yet.
+Status: **first test setup**: a NodeMCU v3 and a CS5460A breakout on a
+breadboard, with a test program. Not built or tested on hardware yet.
 
 * [docs/plan.md](docs/plan.md): what we are going to build, the decisions still
   open, and the order of work.
+* [docs/hardware.md](docs/hardware.md): the breadboard test setup, wire by wire,
+  and how to run the test program.
 * [docs/measurement.md](docs/measurement.md): how the CS5460A counts Ah
-  (energy register with a fixed voltage, EOUT pulses into the ESP32 pulse
-  counter), copied from the Fa(hr)rad repository where the idea started.
+  (energy register with a fixed voltage, EOUT pulses), copied from the Fa(hr)rad repository where the idea started.
 * [CLAUDE.md](CLAUDE.md): working conventions for this repository.
 
 Related: [rsnel/faradfahrrad](https://github.com/rsnel/faradfahrrad), a home
@@ -24,4 +26,4 @@ trainer controller with the same CS5460A driver, MQTT console, Home Assistant
 discovery and breadboard drawing scripts. Much of this project starts from
 there.
 
-License: GPLv3 (to be added with the first code).
+License: GPLv3 or later, see [LICENSE](LICENSE).
