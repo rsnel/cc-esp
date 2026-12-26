@@ -23,7 +23,7 @@ the numbers next to them.
 * NodeMCU v3 and the CS5460A breakout (4.096 MHz crystal), with pin headers
 * full-size breadboard
 * preformed breadboard wires; the drawing lists how many of each length (in
-  0.1 inch, straight only), eight of length 5
+  0.1 inch, straight only)
 * 4 flexible wires for VIN± and IIN±
 * R1 1 kΩ, R2 10 Ω
 
@@ -47,6 +47,8 @@ the numbers next to them.
   and 26, 20 under 29, 31 under 25, 26 and 27.
 * The USB connector sits about 4 mm inside the edge of the breadboard. Try the
   plug before laying the wires: a thick one may touch the breadboard.
+* From A or J it is 3 holes to the nearest rail and 4 to the other one. On a
+  breadboard with other rails the wires to the rails get another length.
 * The rails are bridged in the middle (1–4); not needed if yours run through.
 * RESET, MODE and PFMON are tied (wires 19, 11, 12): in the Fa(hr)rad the
   floating pins caused resets. Wire 19 runs under the module as it does there.

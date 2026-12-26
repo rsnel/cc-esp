@@ -26,18 +26,19 @@ import sys
 WIRES = "--wires" in sys.argv[1:]
 P = 24
 CMIN, CMAX = -1, 61
-X0, Y0 = 150, 262
-W, H = X0 + 62 * P + 72, 1050
+X0, Y0 = 150, 240
+W, H = X0 + 62 * P + 72, 1004
 
 # y in 0.1 inch; rails: TM/TP = top minus/plus, BM/BP = bottom minus/plus
-RY = {"TM": -5, "TP": -4, "BM": 15, "BP": 16}
+# (3 from A or J to the nearest rail, 4 to the other: measured by Rik)
+RY = {"TM": -4, "TP": -3, "BM": 14, "BP": 15}
 for i, r in enumerate("abcdefghij"):
 	RY[r] = i if i < 5 else i + 2
 RAILCOLS = [c for s in (1, 7, 13, 19, 25, 31, 37, 43, 49, 55)
 	    for c in range(s, s + 5)]
 
 LENGTHS = list(range(1, 11)) + [20, 30, 40, 50]	# in 0.1 inch
-SLACK = .2		# a slightly slanted wire is a little longer
+SLACK = .15		# a slightly slanted wire is a little longer
 RED, BLK, BLU, GRN = "#d32f2f", "#222", "#1e6fd9", "#2e9e44"
 # colours of Rik's set of preformed wires, by length
 CODE = {1: ("bare", "#c4c4c4"), 2: ("red", RED), 3: ("orange", "#f57c00"),
@@ -122,7 +123,7 @@ wire("VD+ to 3V3", f"a{M + 7}", f"TP{M + 7}")
 wire("GND", f"j{M + 6}", f"BM{M + 6}")
 wire("VA+ to 5 V", f"j{M + 7}", f"BP{M + 7}")
 wire("GND for VIN", "a33", "TM33")
-wire("GND for R2", "a56", "TM59")	# slanted: Rik has eight of length 5
+wire("GND for R2", "a56", "TM56")
 wire("RST to VD+ (3V3)", f"g{M}", f"e{M + 7}")
 wire("5 V to bottom +", "j26", "BP26")
 # signals
@@ -322,7 +323,7 @@ text(40, 76, "Top + rail is 3.3 V, bottom + rail is 5 V, both − rails are GND.
      "Wire colours follow the length, as in a set of preformed wires: red does not mean 5 V.", 12, color="#444")
 
 # breadboard
-e(f"<rect x='{X(-2.2)}' y='{Y(-6)}' width='{64.4 * P}' height='{23 * P}' rx='8' "
+e(f"<rect x='{X(-2.2)}' y='{Y(-5)}' width='{64.4 * P}' height='{21 * P}' rx='8' "
   f"fill='#f3f1ea' stroke='#c9c4b5' stroke-width='2'/>")
 e(f"<rect x='{X(-2.2)}' y='{Y(5)}' width='{64.4 * P}' height='{P}' "
   f"fill='#e2ded2'/>")
@@ -348,8 +349,8 @@ for c in [CMIN] + list(range(5, 60, 5)) + [CMAX]:
 		 for r in "aj" for k in (c, c + 1)]
 	t, b = (0 if not here else -.65 if right else .62
 		for here, right in (wired[:2], wired[2:]))
-	text(X(c + t), Y(-2.2) + 4, str(c), 10, "middle", "#777")
-	text(X(c + b), Y(13.6) + 4, str(60 - c), 10, "middle", "#777")
+	text(X(c + t), Y(-1.65) + 4, str(c), 10, "middle", "#777")
+	text(X(c + b), Y(12.65) + 4, str(60 - c), 10, "middle", "#777")
 
 # 31 lies under the long wires 25-27
 for n, pts, k, d in sorted(wires, key=lambda w: w[0] != 31):
@@ -453,7 +454,7 @@ for n, (a, b), *_ in wires:
 	badge(x1 + (x2 - x1) * t, y1 + (y2 - y1) * t, n)
 
 # list of wires
-ty = Y(18.2)
+ty = Y(17.2)
 text(40, ty, "Wires (length in 0.1 inch); lay them in this order, but 31 before 25", 14,
      weight="bold")
 
