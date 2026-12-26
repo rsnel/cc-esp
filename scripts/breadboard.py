@@ -37,7 +37,7 @@ RAILCOLS = [c for s in (1, 7, 13, 19, 25, 31, 37, 43, 49, 55)
 	    for c in range(s, s + 5)]
 
 LENGTHS = list(range(1, 11)) + [20, 30, 40, 50]	# in 0.1 inch
-SLACK = .15		# a slightly slanted wire is a little longer
+SLACK = .2		# a slightly slanted wire is a little longer
 RED, BLK, BLU, GRN = "#d32f2f", "#222", "#1e6fd9", "#2e9e44"
 # colours of Rik's set of preformed wires, by length
 CODE = {1: ("bare", "#c4c4c4"), 2: ("red", RED), 3: ("orange", "#f57c00"),
@@ -122,7 +122,7 @@ wire("VD+ to 3V3", f"a{M + 7}", f"TP{M + 7}")
 wire("GND", f"j{M + 6}", f"BM{M + 6}")
 wire("VA+ to 5 V", f"j{M + 7}", f"BP{M + 7}")
 wire("GND for VIN", "a33", "TM33")
-wire("GND for R2", "a56", "TM56")
+wire("GND for R2", "a56", "TM59")	# slanted: Rik has eight of length 5
 wire("RST to VD+ (3V3)", f"g{M}", f"e{M + 7}")
 wire("5 V to bottom +", "j26", "BP26")
 # signals

@@ -948,9 +948,9 @@
 <path d='M 942.0 262.0 L 942.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='942' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='942' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
-<path d='M 1494.0 262.0 L 1494.0 142.0' fill='none' stroke='#2e9e44' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M 1494.0 262.0 L 1566.0 142.0' fill='none' stroke='#1e6fd9' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='1494' cy='262' r='3.4' fill='#ddd' stroke='#333'/>
-<circle cx='1494' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
+<circle cx='1566' cy='142' r='3.4' fill='#ddd' stroke='#333'/>
 <path d='M 1038.0 454.0 L 1206.0 358.0' fill='none' stroke='#8c8c8c' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='1038' cy='454' r='3.4' fill='#ddd' stroke='#333'/>
 <circle cx='1206' cy='358' r='3.4' fill='#ddd' stroke='#333'/>
@@ -1163,8 +1163,8 @@
 <text x='1206.0' y='589.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>16</text>
 <circle cx='942.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
 <text x='942.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>17</text>
-<circle cx='1494.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
-<text x='1494.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>18</text>
+<circle cx='1530.0' cy='202.0' r='8.5' fill='#fff' stroke='#333'/>
+<text x='1530.0' y='205.8' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>18</text>
 <circle cx='1142.2' cy='394.5' r='8.5' fill='#fff' stroke='#333'/>
 <text x='1142.2' y='398.3' font-size='10' text-anchor='middle' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>19</text>
 <circle cx='774.0' cy='586.0' r='8.5' fill='#fff' stroke='#333'/>
@@ -1277,10 +1277,10 @@
 <text x='506.0' y='829.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
 <text x='518.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>A33 → top − 33</text>
 <text x='655.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND for VIN</text>
-<line x1='456' x2='480' y1='846.8' y2='846.8' stroke='#2e9e44' stroke-width='7' stroke-linecap='round'/>
+<line x1='456' x2='480' y1='846.8' y2='846.8' stroke='#1e6fd9' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>18</text>
-<text x='506.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>5</text>
-<text x='518.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>A56 → top − 56</text>
+<text x='506.0' y='850.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>6</text>
+<text x='518.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>A56 → top − 59</text>
 <text x='655.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>GND for R2</text>
 <line x1='456' x2='480' y1='867.8' y2='867.8' stroke='#8c8c8c' stroke-width='7' stroke-linecap='round'/>
 <text x='446.0' y='871.8' font-size='12' text-anchor='end' fill='#111' font-weight='bold' font-family='DejaVu Sans, Arial, sans-serif'>19</text>
@@ -1355,7 +1355,7 @@
 <text x='1210.0' y='808.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>This puts about +33 mV on the current input.</text>
 <text x='1210.0' y='829.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Zero: IIN+ to D56.</text>
 <text x='1210.0' y='850.8' font-size='12' text-anchor='start' fill='#111' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Reverse: swap C52 and C56.</text>
-<text x='40.0' y='974.8' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Needed: 6× length 2,  5× length 4,  9× length 5,  2× length 6,  1× length 8,  2× length 10,  4× length 20,  2× length 30.</text>
+<text x='40.0' y='974.8' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Needed: 6× length 2,  5× length 4,  8× length 5,  3× length 6,  1× length 8,  2× length 10,  4× length 20,  2× length 30.</text>
 <text x='40.0' y='992.8' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Under the NodeMCU nothing lies on top of anything else; wires leave at the short ends, because the plastic of the pin headers closes off the long sides.</text>
 <text x='40.0' y='1010.8' font-size='12' text-anchor='start' fill='#444' font-weight='normal' font-family='DejaVu Sans, Arial, sans-serif'>Short wires lie flat, long ones go over them: 19 under 25 and 26, 20 under 29, 31 under 25, 26 and 27. The outlines of the boards are estimates; the pin positions count.</text>
 </svg>

@@ -23,7 +23,7 @@ the numbers next to them.
 * NodeMCU v3 and the CS5460A breakout (4.096 MHz crystal), with pin headers
 * full-size breadboard
 * preformed breadboard wires; the drawing lists how many of each length (in
-  0.1 inch, straight only), nine of length 5
+  0.1 inch, straight only), eight of length 5
 * 4 flexible wires for VIN± and IIN±
 * R1 1 kΩ, R2 10 Ω
 
