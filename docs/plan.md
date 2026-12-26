@@ -83,8 +83,8 @@ These need Rik's answers before the hardware design is fixed:
 2. **Where the tap sits relative to the JK-BMS current sensor.** Downstream,
    the BMS sees the current too, but its SoC is unusable anyway.
 3. **Whether method 1 works** (forced voltage via VDCoff). To be tested with
-   the test program in this repository, see "Order of work". If not, method 2 (the board's 3V3,
-   divided, and dividing E by the measured V).
+   the test program in this repository, see "Order of work". If not, method 2
+   (the board's 3V3, divided, and dividing E by the measured V).
 4. **MQTT topic names and payload** for the estimator. Proposal below.
 5. **Where the device is mounted** and how it gets WiFi there.
 
