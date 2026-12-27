@@ -150,3 +150,13 @@ one average per minute, 4.3 hours, no shunt):
 * No pulses, no cycle counted twice as far as the log shows.
 * Not covered: other temperatures, and the shunt itself with its connections
   (thermoelectric voltages).
+
+**2026-12-27, first run of the real firmware** (about an hour with 33 mV from the
+resistors, reads as 109.3 A):
+
+* Total from the pulses 110.1033 Ah, from the energy register 110.0966 Ah: 0.0067 Ah
+  apart, half a pulse.
+* 109.3004 A is 32.790 mV; the offset-free value of the second run was 32.777 mV.
+* 3696 cycles in 3701 s, no restarts. 30 times a cycle was seen twice and
+  skipped; counted, that would have made the energy total 0.9 Ah too high.
+* WiFi, MQTT and the console over MQTT work.
