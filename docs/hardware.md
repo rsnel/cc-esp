@@ -65,6 +65,8 @@ the numbers next to them.
 
 ## Test program
 
+This is `src/cstest.cpp`; for the real firmware see [firmware.md](firmware.md).
+
     pio run -e cstest -t upload -t monitor
 
 `h` lists the commands. With IIN+ on C52 the input is 3.3 V · 100/10100 =

@@ -3,6 +3,7 @@
 #include <SPI.h>
 #include "config.h"
 #include "cs5460a.h"
+#include "log.h"
 
 /* commands */
 #define CMD_SYNC0	0xFE
@@ -116,7 +117,7 @@ bool CS5460A::begin()
 		delay(2);
 	}
 	if (i == 50) {
-		Serial.printf("cs5460a: no reply, config reads %06x "
+		logf("cs5460a: no reply, config reads %06x "
 				"(must be 000001)\n", v);
 		return false;
 	}
@@ -143,7 +144,7 @@ bool CS5460A::poll()
 	status = read(REG_STATUS);
 	if (!(status & ST_DRDY)) {
 		if (millis() - t_cycle > CYCLE_TIMEOUT_MS) {
-			Serial.println("cs5460a: no measurement cycle, "
+			logln("cs5460a: no measurement cycle, "
 					"restarting");
 			restarts++;
 			begin();
@@ -186,7 +187,7 @@ bool CS5460A::calibrate_ioff()
 	t0 = millis();
 	while (!(read(REG_STATUS) & ST_DRDY)) {
 		if (millis() - t0 > CYCLE_TIMEOUT_MS) {
-			Serial.println("cs5460a: calibration timed out");
+			logln("cs5460a: calibration timed out");
 			begin();
 			return false;
 		}
@@ -211,7 +212,7 @@ int CS5460A::spitest(int n)
 		got = read(REG_CYCLE_COUNT);
 		if (got == p) good++;
 		else if (shown++ < 3)
-			Serial.printf("  wrote %06x, read %06x\n", p, got);
+			logf("  wrote %06x, read %06x\n", p, got);
 		if (i%50 == 49) yield();
 	}
 	return good;
@@ -226,8 +227,8 @@ void CS5460A::dump()
 	int i;
 
 	for (i = 0; i < 16; i++)
-		Serial.printf("  %2d %-12s %06x\n", i, name[i], read(i));
-	Serial.printf("  %2d %-12s %06x\n", REG_CONTROL, "control",
+		logf("  %2d %-12s %06x\n", i, name[i], read(i));
+	logf("  %2d %-12s %06x\n", REG_CONTROL, "control",
 			read(REG_CONTROL));
 }
 

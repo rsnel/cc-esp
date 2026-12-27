@@ -10,11 +10,13 @@ inverters is invisible to them, so the tap gets its own counter. It publishes a
 running Ah total over MQTT, and the estimator adds it as an extra discharge
 term.
 
-Status: **first test setup**: a NodeMCU v3 and a CS5460A breakout on a
-breadboard, with a test program. Not built or tested on hardware yet.
+Status: the breadboard works with a test voltage (no shunt yet). The firmware is
+written and tested against a simulated chip, not on the hardware yet.
 
 * [docs/plan.md](docs/plan.md): what we are going to build, the decisions still
   open, and the order of work.
+* [docs/firmware.md](docs/firmware.md): the firmware: building, OTA, calibrating,
+  console and MQTT topics.
 * [docs/hardware.md](docs/hardware.md): the breadboard test setup, wire by wire,
   and how to run the test program.
 * [docs/measurement.md](docs/measurement.md): how the CS5460A counts Ah

@@ -16,3 +16,24 @@
 
 #define VFORCE		0.5f	/* forced voltage, fraction of full scale */
 #define PULSE_HZ	8.f	/* EOUT rate when v and i are both full scale */
+
+/* ---- shunt: 75 mV at 250 A ---- */
+#define SHUNT_OHM	0.0003f
+/* current at full scale; default, 'cal current' replaces it; negative
+ * after 'cal reverse' */
+#define A_FS_DEFAULT	((CS_GAIN50 ? 0.050f : 0.250f)/SHUNT_OHM)
+
+/* ---- storing the total ----
+ * In RTC memory at every change (survives a reset and OTA, not a power cut),
+ * and in flash: at most once per SAVE_MIN_MS, when it changed by SAVE_AH, and
+ * after SAVE_MAX_MS for smaller changes. */
+#define SAVE_MIN_MS	60000UL
+#define SAVE_MAX_MS	600000UL
+#define SAVE_AH		0.1
+
+/* ---- network ----
+ * Address by DHCP, host name NODE_NAME. */
+#define NODE_NAME	"cc-esp"
+#define MQTT_BROKER	"192.168.4.1"
+#define MQTT_PORT	1883
+#define PUBLISH_MS	5000UL

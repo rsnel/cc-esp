@@ -23,23 +23,31 @@ battery + ──┬──[fuse]────────────────�
             │
             └──[fuse]──[DC-DC 60 V → 5 V]── 5 V for the electronics
                               │ −
-battery − ──────────────┬─────┴──[shunt]─────── tap load (−)
-                        │        │     │
-                       GND     IIN−   IIN+
-                        │      ┌──────────┐ EOUT/EDIR ┌─────────┐
-                        └──────┤ CS5460A  ├──────────►│ ESP8266 │ ── WiFi ── MQTT
-                               └────┬─────┘  SPI      └─────────┘
+battery − ────────[shunt]─────┴──────────────── tap load (−) = 0 V
+                   │   │      │
+                IIN+   IIN−   GND
+                 ┌──────────┐ EOUT/EDIR ┌─────────┐
+                 │ CS5460A  ├──────────►│ ESP8266 │ ── WiFi ── MQTT
+                 └────┬─────┘  SPI      └─────────┘
 ```
+
+* **0 V of the electronics is the load side of the shunt** (Rik, 2026-12-27), so
+  the loads and the electronics share their ground. IIN− goes to 0 V and IIN+ to
+  the battery side, which is then at most 50 mV *below* 0 V while discharging
+  (the chip allows 250 mV). The sign is reversed by that: `cal reverse` in the
+  firmware makes discharge positive again.
+* **Exactly one connection to 0 V:** the electronics, the DC-DC converter's minus
+  and everything else grounded go to the load side. Anything that also touches
+  battery minus bypasses the shunt.
 
 * **Fuses in the plus leads only, at the battery.** A blown fuse in the minus
   lead would let the load pull that lead, and with it the ground of the
   electronics (and a PC on USB), up to about 50 V.
-* **The meter's own consumption is not counted:** the converter's minus is on
-  the battery side of the shunt. Estimate: 10 mA from the battery, 0.25 Ah per
-  day. To be measured, then added as a constant in the firmware.
+* **The meter's own consumption is counted too:** the converter's minus is on the
+  load side of the shunt.
 
-* Low-side shunt in the tap's own minus lead. The CS5460A's ground is the
-  battery minus, so nothing in the measurement floats at 50–58 V.
+* Low-side shunt in the tap's own minus lead, with the CS5460A's ground on the
+  load side of it, so nothing in the measurement floats at 50–58 V.
 * The voltage channel gets a fixed voltage (method 1: VIN shorted to GND and a
   constant written into the DC offset register), so the energy register is
   proportional to the true average current, with sign.
@@ -84,10 +92,10 @@ These need Rik's answers before the hardware design is fixed:
    into the battery through the tap (the counter handles both directions).
 2. **Where the tap sits relative to the JK-BMS current sensor.** Downstream,
    the BMS sees the current too, but its SoC is unusable anyway.
-3. **Whether method 1 works** (forced voltage via VDCoff). To be tested with
-   the test program in this repository, see "Order of work". If not, method 2
-   (the board's 3V3, divided, and dividing E by the measured V).
-4. **MQTT topic names and payload** for the estimator. Proposal below.
+3. **Method 1 works** (2026-12-27, see the results in
+   [hardware.md](hardware.md)).
+4. **MQTT topic names and payload** for the estimator: built as proposed below,
+   easy to change.
 5. **Where the device is mounted** and how it gets WiFi there.
 
 ## Proposed MQTT interface
@@ -103,9 +111,8 @@ Topic base `cc-esp` (or a name Rik prefers):
 | `cc-esp/console/...` | text | remote console, as in the Fa(hr)rad |
 
 * Publish every few seconds and whenever the total has changed by a set amount.
-* The total is stored in flash from time to time (wear-aware: for example every
-  0.1 Ah of change or every 10 minutes) and restored at boot, so a reboot loses
-  at most that last step.
+* The total is stored in flash (at most once a minute) and in RTC memory, see
+  [firmware.md](firmware.md).
 * The estimator works with differences between messages. If the total goes
   down while `boot` changed, it takes the new value as a fresh start. A lost
   message loses nothing.
@@ -134,25 +141,7 @@ full-size breadboard.
 
 ## Firmware
 
-A lean variant of the Fa(hr)rad firmware: PlatformIO, Arduino framework
-(espressif8266 4.x, Arduino core 3.1.x). The WiFi, OTA and settings code of the
-Fa(hr)rad is for the ESP32 and needs adapting. Pieces to carry over from
-rsnel/faradfahrrad:
-
-* `src/cs5460a.{h,cpp}`: driver, including `force_voltage()` for method 1,
-  offset registers, start/halt and a 200 kHz SPI option for long wires;
-* the MQTT console (and `scripts/console.py`), logging, debug switches per
-  subsystem;
-* Home Assistant discovery, OTA, flash settings, `secrets.h` (gitignored) with
-  `secrets.h.example`.
-
-New:
-
-* interrupts on EOUT (positive) and EDIR (negative); the total in Ah as a 64-bit
-  pulse count times K;
-* calibration commands: current offset at zero current (stored in flash), K from
-  a known current (stored in flash), the forced voltage value;
-* the MQTT interface above.
+Written, see [firmware.md](firmware.md).
 
 ## Order of work
 
