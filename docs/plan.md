@@ -75,11 +75,13 @@ would lose them too).
 
 These need Rik's answers before the hardware design is fixed:
 
-1. **Maximum tap current and the kind of load.** The shunt will be 75 mV at 250 A
-   (0.3 mΩ). At gain 50 (±50 mV) that measures up to 166 A, at gain 10 (±250 mV)
-   the full 250 A but with five times larger offset errors. For scale: 1 µV of
-   offset is 3.3 mA, or 0.08 Ah per day. Does current
-   ever flow back into the bank through the tap (charging)?
+1. **Decided (2026-12-27): shunt 75 mV at 250 A (0.3 mΩ), gain 50** (±50 mV, so
+   up to 166 A). Rik: the tap only goes above 160 A in a short circuit, which is
+   the fuse's job; the counter then clips for a moment. Series resistors in
+   both sense leads limit the current into the chip in that case. For scale:
+   1 µV of offset is 3.3 mA, or 0.08 Ah per day.
+   Still open: the kind of load, the fuse, and whether current can flow back
+   into the battery through the tap (the counter handles both directions).
 2. **Where the tap sits relative to the JK-BMS current sensor.** Downstream,
    the BMS sees the current too, but its SoC is unusable anyway.
 3. **Whether method 1 works** (forced voltage via VDCoff). To be tested with
