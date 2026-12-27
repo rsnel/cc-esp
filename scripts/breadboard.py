@@ -84,14 +84,14 @@ for i, (t, b) in enumerate(zip(MCU_T, MCU_B)):
 	pins[f"U1.{t}@a{N + i}"] = f"a{N + i}"
 	pins[f"U1.{b}@j{N + i}"] = f"j{N + i}"
 for i, (t, b) in enumerate(zip(MOD_T, MOD_B)):
-	pins[f"U2.{t}@d{M + i}"] = f"d{M + i}"
+	pins[f"U2.{t}@c{M + i}"] = f"c{M + i}"	# rows C and I: measured by Rik
 	pins[f"U2.{b}@i{M + i}"] = f"i{M + i}"
 # outlines (x0, y0, x1, y1) and headers (y, x0, x1), estimated from photos
-BODY = {"U1": (N - 4.4, -0.7, N + 18.4, 11.7), "U2": (M - 3, 2.2, M + 10, 11.3)}
+BODY = {"U1": (N - 4.4, -0.7, N + 18.4, 11.7), "U2": (M - 3, 1.2, M + 10, 11.3)}
 HEADERS = [("U1", 0, N - .5, N + 14.5), ("U1", 11, N - .5, N + 14.5),
-	   ("U2", 3, M - .5, M + 7.5), ("U2", 10, M - .5, M + 7.5)]
-PAD = {"VIN+": (M - 1.6, 5.8), "VIN-": (M - 1.6, 7.4),
-       "IIN+": (M + 8.9, 5.8), "IIN-": (M + 8.9, 7.4)}
+	   ("U2", 2, M - .5, M + 7.5), ("U2", 10, M - .5, M + 7.5)]
+PAD = {"VIN+": (M - 1.6, 5.3), "VIN-": (M - 1.6, 6.9),
+       "IIN+": (M + 8.9, 5.3), "IIN-": (M + 8.9, 6.9)}
 
 # ------------------------------------------------------------------ wires
 wires = []	# (number, (hole, hole), length, description)
@@ -130,24 +130,24 @@ wire("5 V to bottom +", "j26", "BP26")
 wire("D2 (EOUT)", f"f{N + 12}", f"e{N + 16}")
 wire("to EUT", f"b{N + 16}", f"b{M + 3}")
 wire("D1 (EDIR)", f"f{N + 13}", f"e{N + 17}")
-wire("to EIR", f"c{N + 17}", f"c{M + 4}")
+wire("to EIR", f"d{N + 17}", f"d{M + 4}")
 wire("D0 to CS", f"f{N + 14}", f"f{M + 1}")
 wire("D5 to SLK", f"g{N + 7}", f"g{M + 4}")
 wire("D6 to SDO", f"h{N + 6}", f"h{M + 3}")
 wire("D7", f"i{N + 5}", f"i{N + 15}")
 wire("to SDI", f"j{N + 15}", f"j{M + 2}")
-wire("VU (5 V)", f"d{N + 12}", "d26")
+wire("VU (5 V)", f"c{N + 12}", "c26")
 wire("5 V, lay before 25", "e26", "f26")
 
 parts = {"R1": ("TP52", "a52", "R1 10k"), "R2": ("b52", "b56", "R2 100 Ω")}
 # leads from the module's screw terminals / pads, over the top
-leads = [("VIN+", "d33", BLK), ("VIN-", "e33", BLK),
+leads = [("VIN+", "c33", BLK), ("VIN-", "e33", BLK),
 	 ("IIN+", "c52", GRN), ("IIN-", "c56", BLK)]
 
 # ------------------------------------------------------------------ net check
 EXPECT = {
 	"GND": {"U1.G@a5", "U1.G@a9", "U1.G@a17", "U1.G@j5", "U1.G@j12",
-		"U2.MDE", "U2.GND@d42", "U2.GND@d43", "U2.GND@i43",
+		"U2.MDE", "U2.GND@c42", "U2.GND@c43", "U2.GND@i43",
 		"R2.2", "U2.VIN+", "U2.VIN-", "U2.IIN-"},
 	"3V3": {"U1.3V@a8", "U1.3V@j4", "U1.3V@j13", "U2.PON", "U2.VD+", "U2.RST",
 		"R1.1"},
@@ -390,7 +390,7 @@ board("U1", "#16324a", "", "")
 board("U2", "#1d1d1d", "", "")
 pinrow(MCU_T, N, 0, -11)
 pinrow(MCU_B, N, 11, 20)
-pinrow(MOD_T, M, 3, -11)
+pinrow(MOD_T, M, 2, -11)
 pinrow(MOD_B, M, 10, 20)
 if not WIRES:
 	e(f"<rect x='{X(N - 5.1)}' y='{Y(4.1)}' width='{2.3 * P}' height='{2.8 * P}' "
@@ -486,7 +486,7 @@ if W > x + 300:
 	text(x, y, "After the boards are in", 14, weight="bold")
 	for i, s in enumerate((
 			"R1 10k: top + 52 → A52", "R2 100 Ω: B52 → B56",
-			"VIN+ → D33,  VIN− → E33 (both GND)",
+			"VIN+ → C33,  VIN− → E33 (both GND)",
 			"IIN+ → C52,  IIN− → C56",
 			"About +33 mV on the current input. Other values:", "R2 47 Ω to 1k, R1 about 100 × R2.",
 			"Zero: IIN+ to D56.",
