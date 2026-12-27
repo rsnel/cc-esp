@@ -96,7 +96,20 @@ void net_begin(cmd_cb_t cmd, void (*before_ota)())
 
 	ArduinoOTA.setHostname(NODE_NAME);
 	ArduinoOTA.setPassword(OTA_PASSWORD);
-	ArduinoOTA.onEnd([]() { ota_cb(); });
+	ArduinoOTA.onStart([]() { logln("ota: started, connecting to the PC"); });
+	ArduinoOTA.onEnd([]() {
+		logln("ota: done, restarting");
+		ota_cb();
+	});
+	ArduinoOTA.onError([](ota_error_t e) {
+		logf("ota: failed, %s\n",
+				e == OTA_AUTH_ERROR ? "wrong password" :
+				e == OTA_BEGIN_ERROR ? "does not fit" :
+				e == OTA_CONNECT_ERROR ? "cannot reach the PC "
+				"(TCP 3233, firewall?)" :
+				e == OTA_RECEIVE_ERROR ? "connection lost" :
+				"image not accepted");
+	});
 
 	client.setTimeout(2000);
 	mqtt.setServer(MQTT_BROKER, MQTT_PORT);

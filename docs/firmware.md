@@ -12,6 +12,11 @@
 4. After that over WiFi: `CC_ESP_OTA_PASSWORD=... pio run -e ota -t upload`. If the
    name `cc-esp.iot.snel.it` does not exist: add `--upload-port <ip>`.
 
+   The ESP then connects back to the PC on **TCP 3233**. If the upload stops at
+   `Waiting for device...`, that connection is blocked: by the firewall of the
+   PC, or by the router between the IoT network and the PC. The console shows
+   `ota: failed, cannot reach the PC`.
+
 ## Counting
 
 * The total comes from the pulses of the CS5460A (mechanical counter mode, 128 ms
