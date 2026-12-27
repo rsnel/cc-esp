@@ -112,7 +112,28 @@ so 32.7 mV expected, 32.2 mV with 30 kΩ of input resistance):
 * Forced voltage 0.5: V 0.4576, constant to the last digit over 20 s. E is the
   product of that V and the measured I, so method 1 works.
 * EOUT agrees with E: 73 pulses in 20 s, 73.2 expected.
-* Current input clipped at −50 mV (`I-RANGE I-OSC`): cause not found yet, so no
-  result for the current scale.
+* Current input clipped at −50 mV (`I-RANGE I-OSC`): a wrong connection, corrected.
 * The pulses in normal mode are only 31 µs wide. Too short to read the direction
   in an ESP8266 interrupt with WiFi on; hence mechanical counter mode since then.
+
+**2026-12-27, second run** (same resistors, connection corrected, mechanical
+counter mode):
+
+| run | Iavg | pulses |
+|---|---|---|
+| IIN+ on C52, IIN− on C56 | +33.345 mV | 2.4/s, all on EOUT |
+| swapped | −32.209 mV | 2.4/s, all on EDIR |
+| both at GND | +0.582 mV | none in 10 s |
+
+* Scale: half the difference is 32.777 mV. Calculated: 32.67 mV without and
+  32.17 mV with the 30 kΩ (typical) of the current input. So the full scale at
+  gain 50 is 50 mV as in the datasheet, not 100 mV, and the scale is right to
+  within 2 % before calibration. The final scale comes from a known current
+  through the real shunt.
+* Offset: half the sum is 0.568 mV, measured directly 0.582 mV. With the shunt
+  (0.3 mΩ) that is 1.9 A or 47 Ah per day, so calibrating it away is a must, and
+  its drift decides the accuracy. Not measured yet.
+* The reading is steady to about 1 µV within a run (3 mA with the shunt).
+* V 0.4586 instead of 0.5: constant offset of the V channel, divided out.
+* In two runs one cycle was read twice (total E too high by one cycle, pulses
+  right). Fixed since, and the first cycle after a start is now skipped.

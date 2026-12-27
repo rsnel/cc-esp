@@ -131,6 +131,7 @@ bool CS5460A::begin()
 	cmd(CMD_HALT);
 	cmd(CMD_START_CONT);
 	t_cycle = millis();
+	first = true;
 	ok = true;
 	return true;
 }
@@ -149,7 +150,20 @@ bool CS5460A::poll()
 		}
 		return false;
 	}
+	/* now and then DRDY is still set after it was cleared: the same cycle
+	 * again, do not count it twice */
+	if (millis() - t_cycle < CS_CYCLE_COUNT/8UL) {
+		write(REG_STATUS, ST_DRDY);
+		again++;
+		return false;
+	}
 	t_cycle = millis();
+	/* the filters still settle in the first cycle */
+	if (first) {
+		first = false;
+		write(REG_STATUS, status);
+		return false;
+	}
 	irms = read(REG_IRMS)/16777216.f;
 	vrms = read(REG_VRMS)/16777216.f;
 	/* the register holds the sum over the cycle, divided by 4096 */

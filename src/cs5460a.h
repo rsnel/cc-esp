@@ -33,6 +33,7 @@ public:
 	float e = NAN;		/* average of v*i, signed */
 	uint32_t status = 0;
 	uint32_t cycles = 0, restarts = 0;
+	uint32_t again = 0;	/* DRDY seen twice for one cycle */
 	bool ok = false;
 
 	static float sfrac(uint32_t r);	/* signed register to -1..1 */
@@ -44,4 +45,5 @@ private:
 
 	int cs;
 	uint32_t t_cycle = 0;
+	bool first = true;
 };

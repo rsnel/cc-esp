@@ -33,6 +33,9 @@ static double e_sum, p_sum;	/* mV*s at the current input, from E, pulses */
 static int32_t p_last;
 static uint32_t t_zero;
 static bool paused;
+static int every = 1;		/* cycles per line */
+static int n_avg;
+static double mv_avg;
 
 static void zero()
 {
@@ -40,6 +43,8 @@ static void zero()
 	n_pos = n_neg = 0;
 	interrupts();
 	e_sum = p_sum = 0;
+	n_avg = 0;
+	mv_avg = 0;
 	p_last = 0;
 	t_zero = millis();
 }
@@ -54,6 +59,7 @@ static void help()
 		"  f <hz>    pulse rate at full scale, 0.1..8\n"
 		"  z         zero the totals\n"
 		"  r         show the registers\n"
+		"  a <n>     one line per n seconds, with the average\n"
 		"  p         pause / continue the measurement lines\n"
 		"  s         start again (reset the chip)\n"
 		"  h         this help");
@@ -83,6 +89,7 @@ static bool start()
 		hints();
 		return false;
 	}
+	Serial.printf("cycles seen twice since power-up: %u\n", chip.again);
 	Serial.printf("chip running: forced voltage %.3f, pulse rate %.2f Hz, "
 			"I offset %.5f\n", chip.vforce, chip.pulse_hz,
 			CS5460A::sfrac(chip.ioff));
@@ -111,8 +118,14 @@ static void measure()
 	p_sum += (p - p_last)*(double)IFS_MV/(chip.pulse_hz*v);
 	p_last = p;
 
+	mv_avg += mv;
+	if (++n_avg < every) return;
+	mv = mv_avg/n_avg;
+	mv_avg = 0;
+	n_avg = 0;
+
 	if (paused) return;
-	Serial.printf("%6.0f s  V %.4f  Irms %7.3f mV  Iavg %+8.3f mV | "
+	Serial.printf("%6.0f s  V %.4f  Irms %7.3f mV  Iavg %+9.4f mV | "
 			"EOUT %u  EDIR %u | total E %+.1f  pulses %+.1f "
 			"mVs%s\n", t, chip.vrms, chip.irms*IFS_MV, mv, np, nn,
 			e_sum, p_sum, CS5460A::flags(chip.status));
@@ -161,6 +174,11 @@ static void command(const char *s)
 		break;
 	case 'r':
 		chip.dump();
+		break;
+	case 'a':
+		every = x < 1.f ? 1 : x > 3600.f ? 3600 : (int)x;
+		n_avg = 0;
+		mv_avg = 0;
 		break;
 	case 'p':
 		paused = !paused;
