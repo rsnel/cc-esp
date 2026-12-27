@@ -139,3 +139,14 @@ counter mode):
 * V 0.4586 instead of 0.5: constant offset of the V channel, divided out.
 * In two runs one cycle was read twice (total E too high by one cycle, pulses
   right). Fixed since, and the first cycle after a start is now skipped.
+
+**2026-12-27, drift of the zero** (test program, both leads at GND, after `c`,
+one average per minute, 4.3 hours, no shunt):
+
+* Total 5.8 mV·s in 15540 s: 0.37 µV on average. With the shunt that is 1.2 mA or
+  0.03 Ah per day.
+* The minute averages in the last half hour lie between 0.2 and 0.7 µV (0.02 to
+  0.06 Ah per day).
+* No pulses, no cycle counted twice as far as the log shows.
+* Not covered: other temperatures, and the shunt itself with its connections
+  (thermoelectric voltages).
