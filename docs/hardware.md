@@ -86,17 +86,33 @@ connected and powered.
 | step | do | expect |
 |---|---|---|
 | 1 | start | `SPI test: 1000/1000 correct` |
-| 2 | leave it running | V 0.5000 and constant; Irms and Iavg about +33 mV |
-| 3 | watch the pulses | about 2.6 per second, all `+`; the two totals (E and EOUT) stay together |
-| 4 | swap IIN+ and IIN− (C52 ↔ C56) | Iavg about −33 mV, pulses counted as `-` |
+| 2 | leave it running | V constant, around 0.5 (0.4576 was measured: the V channel has an offset of its own); Irms and Iavg about +33 mV |
+| 3 | watch the pulses | about 2.6 per second, all on EOUT; the two totals (E and pulses) stay together |
+| 4 | swap IIN+ and IIN− (C52 ↔ C56) | Iavg about −33 mV, pulses on EDIR instead of EOUT |
 | 5 | IIN+ to D56, then `c` | the offset; Iavg around 0 afterwards |
-| 6 | IIN+ back to C52, then `v 0.25` | V 0.2500, Iavg unchanged, half as many pulses |
+| 6 | IIN+ back to C52, then `v 0.25` | V 0.25 lower than before, Iavg unchanged, half as many pulses |
 
 * Step 6 shows that the forced voltage enters the energy calculation, which is
   what method 1 depends on.
 * If steps 2–4 give twice the expected millivolts, the full scale at gain 50 is
   not what the datasheet says. The Fa(hr)rad driver uses 100 mV there, taken
   from ESPHome, the datasheet says ±50 mV.
-* The number in µs is the pulse width. It must be much longer than the time an
-  interrupt can be delayed, or the direction is read too late.
+* `I-RANGE` with `I-OSC` and Irms at exactly 50.000 mV: the voltage on the input
+  is far beyond ±50 mV, so check the leads and R1/R2 with a multimeter. Swapped
+  leads alone only change the sign.
+* The pulses are 128 ms wide (mechanical counter mode, max. 7.8 per second).
 * `no reply`: the program prints what it read and what that points to.
+
+## Results
+
+**2026-12-27, first run** (first firmware version; R1 47.41 kΩ, R2 471.3 Ω, 3.319 V,
+so 32.7 mV expected, 32.2 mV with 30 kΩ of input resistance):
+
+* SPI: 1000/1000 correct.
+* Forced voltage 0.5: V 0.4576, constant to the last digit over 20 s. E is the
+  product of that V and the measured I, so method 1 works.
+* EOUT agrees with E: 73 pulses in 20 s, 73.2 expected.
+* Current input clipped at −50 mV (`I-RANGE I-OSC`): cause not found yet, so no
+  result for the current scale.
+* The pulses in normal mode are only 31 µs wide. Too short to read the direction
+  in an ESP8266 interrupt with WiFi on; hence mechanical counter mode since then.

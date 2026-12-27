@@ -43,9 +43,8 @@ battery − ──────────────┬─────┴─�
 * The voltage channel gets a fixed voltage (method 1: VIN shorted to GND and a
   constant written into the DC offset register), so the energy register is
   proportional to the true average current, with sign.
-* EOUT pulses (direction on EDIR) are counted in an interrupt. The ESP8266 has
-  no hardware pulse counter, so the pulse rate is kept low (about 10 per second
-  at full scale); see "Board and pinout".
+* Pulses in mechanical counter mode are counted in an interrupt: 128 ms wide, on
+  EOUT for positive and on EDIR for negative energy, at most 7.8 per second.
 * One DC-DC converter from the battery powers everything.
 
 ## Board and pinout
@@ -65,20 +64,21 @@ breakout** as in the Fa(hr)rad, on one full-size breadboard. Layout:
 
 D3, D4 and D8 stay free: their level at power-up selects the boot mode.
 
-Counting in an interrupt: a flash write blocks interrupts for a while, but one
-pending edge is remembered. So no pulse is lost as long as the block is shorter
-than the time between two pulses. The direction is less certain: EDIR is only
-low during a negative pulse, so the interrupt must run before the pulse ends.
-The test program measures the pulse width. The energy register, read every
-second, is the cross-check. Pulses during a reboot are lost (an ESP32's counter
+Counting in an interrupt: the ESP8266 has no hardware pulse counter, and WiFi or a
+flash write can delay an interrupt. In mechanical counter mode the pulses last
+128 ms and each direction has its own pin, so neither gets lost (in normal mode
+they were 31 µs). The energy register, read every second, is the cross-check.
+Pulses during a reboot are lost (an ESP32's counter
 would lose them too).
 
 ## Decisions still open
 
 These need Rik's answers before the hardware design is fixed:
 
-1. **Maximum tap current and the kind of load.** This sets the shunt and the
-   current gain (gain 50: ±50 mV full scale, gain 10: ±250 mV). Does current
+1. **Maximum tap current and the kind of load.** The shunt will be 75 mV at 250 A
+   (0.3 mΩ). At gain 50 (±50 mV) that measures up to 166 A, at gain 10 (±250 mV)
+   the full 250 A but with five times larger offset errors. For scale: 1 µV of
+   offset is 3.3 mA, or 0.08 Ah per day. Does current
    ever flow back into the bank through the tap (charging)?
 2. **Where the tap sits relative to the JK-BMS current sensor.** Downstream,
    the BMS sees the current too, but its SoC is unusable anyway.
@@ -146,7 +146,7 @@ rsnel/faradfahrrad:
 
 New:
 
-* an interrupt on EOUT with EDIR as the direction; the total in Ah as a 64-bit
+* interrupts on EOUT (positive) and EDIR (negative); the total in Ah as a 64-bit
   pulse count times K;
 * calibration commands: current offset at zero current (stored in flash), K from
   a known current (stored in flash), the forced voltage value;

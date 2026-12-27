@@ -22,11 +22,16 @@
 #define REG_IRMS	11
 #define REG_VRMS	12
 #define REG_STATUS	15
+#define REG_CONTROL	28
 
 /* config bits; IHPF (5) and VHPF (6) stay 0: DC */
 #define CFG_K1		(1UL << 0)
 #define CFG_RESET	(1UL << 7)
 #define CFG_GI_50X	(1UL << 16)
+
+/* control bits */
+#define CTL_MECH	(1UL << 6)	/* 128 ms pulses: positive on EOUT,
+					 * negative on EDIR; max. 7.8/s */
 
 #define ST_DRDY		(1UL << 23)
 
@@ -117,6 +122,7 @@ bool CS5460A::begin()
 	}
 
 	write(REG_CONFIG, CFG_K1 | (CS_GAIN50 ? CFG_GI_50X : 0));
+	write(REG_CONTROL, CTL_MECH);
 	write(REG_CYCLE_COUNT, CS_CYCLE_COUNT);
 	write(REG_PULSE_RATE, (uint32_t)(pulse_hz*32.f + .5f));
 	write(REG_IDCOFF, ioff);
@@ -207,6 +213,8 @@ void CS5460A::dump()
 
 	for (i = 0; i < 16; i++)
 		Serial.printf("  %2d %-12s %06x\n", i, name[i], read(i));
+	Serial.printf("  %2d %-12s %06x\n", REG_CONTROL, "control",
+			read(REG_CONTROL));
 }
 
 /* only the bits that mean trouble */

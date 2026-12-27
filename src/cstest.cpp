@@ -14,40 +14,33 @@
 
 static CS5460A chip(PIN_CS);
 
-/* EOUT: low during a pulse.  EDIR goes low with it if the energy is
- * negative, and stays high otherwise. */
-static volatile int32_t pulses;		/* net */
-static volatile uint32_t n_pos, n_neg, t_low, width_us;
+/* mechanical counter mode: every pulse is low for 128 ms, on EOUT for positive
+ * energy and on EDIR for negative.  So an interrupt may be very late (WiFi,
+ * flash) without losing a pulse or its direction. */
+static volatile uint32_t n_pos, n_neg;
 
 static void IRAM_ATTR eout_isr()
 {
-	uint32_t in = GPI, now = micros();
-
-	if (in & (1UL << PIN_EOUT)) {
-		width_us = now - t_low;
-		return;
-	}
-	t_low = now;
-	if (in & (1UL << PIN_EDIR)) {
-		pulses = pulses + 1;
-		n_pos = n_pos + 1;
-	} else {
-		pulses = pulses - 1;
-		n_neg = n_neg + 1;
-	}
+	n_pos = n_pos + 1;
 }
 
-static double e_sum;	/* mV*s at the current input, from E */
+static void IRAM_ATTR edir_isr()
+{
+	n_neg = n_neg + 1;
+}
+
+static double e_sum, p_sum;	/* mV*s at the current input, from E, pulses */
+static int32_t p_last;
 static uint32_t t_zero;
 static bool paused;
 
 static void zero()
 {
 	noInterrupts();
-	pulses = 0;
 	n_pos = n_neg = 0;
 	interrupts();
-	e_sum = 0;
+	e_sum = p_sum = 0;
+	p_last = 0;
 	t_zero = millis();
 }
 
@@ -58,7 +51,7 @@ static void help()
 		"  c         calibrate the current offset (IIN+ at GND!)\n"
 		"  n         forget that calibration\n"
 		"  v <x>     forced voltage, -0.9..0.9 of full scale\n"
-		"  f <hz>    pulse rate at full scale, 0.1..1000\n"
+		"  f <hz>    pulse rate at full scale, 0.1..8\n"
 		"  z         zero the totals\n"
 		"  r         show the registers\n"
 		"  p         pause / continue the measurement lines\n"
@@ -99,29 +92,33 @@ static bool start()
 
 static void measure()
 {
+	uint32_t np, nn;
 	int32_t p;
-	uint32_t np, nn, w;
-	float mv, t = (millis() - t_zero)/1000.f;
-	double p_mvs;
+	float v, mv, t = (millis() - t_zero)/1000.f;
 
-	/* E = v*i with v known: gives the average i, with its sign */
-	mv = chip.e/chip.vforce*IFS_MV;
+	/* the V channel has an offset of its own: use the V it measures, not
+	 * the V we asked for.  E = v*i, so E/v is the average i, signed */
+	v = copysignf(chip.vrms, chip.vforce);
+	mv = chip.e/v*IFS_MV;
 	e_sum += mv*(CS_CYCLE_COUNT/4000.);
 
 	noInterrupts();
-	p = pulses;
 	np = n_pos;
 	nn = n_neg;
-	w = width_us;
 	interrupts();
 	/* pulse_hz pulses per second at v = i = 1 */
-	p_mvs = p*(double)IFS_MV/(chip.pulse_hz*chip.vforce);
+	p = np - nn;
+	p_sum += (p - p_last)*(double)IFS_MV/(chip.pulse_hz*v);
+	p_last = p;
 
 	if (paused) return;
 	Serial.printf("%6.0f s  V %.4f  Irms %7.3f mV  Iavg %+8.3f mV | "
-			"pulses +%u -%u (%u us)  total E %+.1f  EOUT %+.1f "
+			"EOUT %u  EDIR %u | total E %+.1f  pulses %+.1f "
 			"mVs%s\n", t, chip.vrms, chip.irms*IFS_MV, mv, np, nn,
-			w, e_sum, p_mvs, CS5460A::flags(chip.status));
+			e_sum, p_sum, CS5460A::flags(chip.status));
+	if (chip.irms > .99f)
+		Serial.printf("          current input beyond +-%.0f mV: this "
+				"is not a measurement\n", IFS_MV);
 }
 
 static void command(const char *s)
@@ -153,7 +150,7 @@ static void command(const char *s)
 		}
 		break;
 	case 'f':
-		if (x < 0.1f || x > 1000.f) help();
+		if (x < 0.1f || x > 8.f) help();
 		else {
 			chip.pulse_hz = x;
 			start();
@@ -203,7 +200,8 @@ void setup()
 	chip.vforce = VFORCE;
 	chip.pulse_hz = PULSE_HZ;
 	SPI.begin();
-	attachInterrupt(digitalPinToInterrupt(PIN_EOUT), eout_isr, CHANGE);
+	attachInterrupt(digitalPinToInterrupt(PIN_EOUT), eout_isr, FALLING);
+	attachInterrupt(digitalPinToInterrupt(PIN_EDIR), edir_isr, FALLING);
 	start();
 }
 
