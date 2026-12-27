@@ -25,7 +25,7 @@ the numbers next to them.
 * preformed breadboard wires; the drawing lists how many of each length (in
   0.1 inch, straight only)
 * 4 flexible wires for VIN± and IIN±
-* R1 1 kΩ, R2 10 Ω
+* R1 10 kΩ, R2 100 Ω, or other values: see "Test voltage"
 
 ## Check first
 
@@ -44,7 +44,7 @@ the numbers next to them.
   height for one wire on top of another.
 * Lay the wires in the order of the list, but 31 before 25. Short wires lie
   flat and the long ones, which have room to bend, go over them: 19 under 25
-  and 26, 20 under 29, 31 under 25, 26 and 27.
+  and 26, 20 under 29, 31 under 25.
 * The USB connector sits about 4 mm inside the edge of the breadboard. Try the
   plug before laying the wires: a thick one may touch the breadboard.
 * From A or J it is 3 holes to the nearest rail and 4 to the other one. On a
@@ -67,8 +67,21 @@ the numbers next to them.
 
     pio run -e cstest -t upload -t monitor
 
-`h` lists the commands. With IIN+ on C52 the input is 3.3 V · 10/1010 =
+`h` lists the commands. With IIN+ on C52 the input is 3.3 V · 100/10100 =
 **about 33 mV**. Full scale is ±50 mV.
+
+### Test voltage
+
+The resistor values are not in the program: it prints the voltage it measures.
+Compare that with a multimeter (DC mV) between D52 and D56, with the module
+connected and powered.
+
+* R2 from 47 Ω to 1 kΩ. Larger is not useful: the current input itself is about
+  30 kΩ, which already takes 3 % off at 1 kΩ (the multimeter shows that too).
+* R1 between 75 and 200 times R2, preferably about 100 times. That gives 16 to
+  43 mV; at less than 65 times the input is over its full scale of 50 mV.
+* The expected values in the table are for 33 mV. The number of pulses per
+  second is mV · 0.08.
 
 | step | do | expect |
 |---|---|---|

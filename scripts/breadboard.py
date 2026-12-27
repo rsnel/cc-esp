@@ -137,9 +137,9 @@ wire("D6 to SDO", f"h{N + 6}", f"h{M + 3}")
 wire("D7", f"i{N + 5}", f"i{N + 15}")
 wire("to SDI", f"j{N + 15}", f"j{M + 2}")
 wire("VU (5 V)", f"d{N + 12}", "d26")
-wire("5 V, lay before 25-27", "e26", "i26")
+wire("5 V, lay before 25", "e26", "f26")
 
-parts = {"R1": ("TP52", "a52", "R1 1k"), "R2": ("b52", "b56", "R2 10 Ω")}
+parts = {"R1": ("TP52", "a52", "R1 10k"), "R2": ("b52", "b56", "R2 100 Ω")}
 # leads from the module's screw terminals / pads, over the top
 leads = [("VIN+", "d33", BLK), ("VIN-", "e33", BLK),
 	 ("IIN+", "c52", GRN), ("IIN-", "c56", BLK)]
@@ -352,7 +352,7 @@ for c in [CMIN] + list(range(5, 60, 5)) + [CMAX]:
 	text(X(c + t), Y(-1.65) + 4, str(c), 10, "middle", "#777")
 	text(X(c + b), Y(12.65) + 4, str(60 - c), 10, "middle", "#777")
 
-# 31 lies under the long wires 25-27
+# 31 lies under the long wire 25
 for n, pts, k, d in sorted(wires, key=lambda w: w[0] != 31):
 	path(pts, CODE[k][1])
 
@@ -448,7 +448,7 @@ if not WIRES:
 
 # wire numbers, at a visible spot
 SPOT = {5: .5, 7: .75, 9: .5, 19: .62, 21: .5, 23: .5, 22: .2, 24: .28, 25: .2,
-	26: .56, 27: .72, 28: .7, 29: .2, 30: .75, 31: .83}	# fraction of the length
+	26: .56, 27: .72, 28: .7, 29: .2, 30: .75, 31: .5}	# fraction of the length
 for n, (a, b), *_ in wires:
 	(x1, y1), (x2, y2), t = pos(a), pos(b), SPOT.get(n, .5)
 	badge(x1 + (x2 - x1) * t, y1 + (y2 - y1) * t, n)
@@ -485,10 +485,10 @@ x, y = 40 + 3 * 390 - 0, ty
 if W > x + 300:
 	text(x, y, "After the boards are in", 14, weight="bold")
 	for i, s in enumerate((
-			"R1 1k: top + 52 → A52", "R2 10 Ω: B52 → B56",
+			"R1 10k: top + 52 → A52", "R2 100 Ω: B52 → B56",
 			"VIN+ → D33,  VIN− → E33 (both GND)",
 			"IIN+ → C52,  IIN− → C56",
-			"This puts about +33 mV on the current input.",
+			"About +33 mV on the current input. Other values:", "R2 47 Ω to 1k, R1 about 100 × R2.",
 			"Zero: IIN+ to D56.",
 			"Reverse: swap C52 and C56.")):
 		text(x, y + 26 + i * 21, s, 12)
@@ -500,7 +500,7 @@ notes = (
 	"Under the NodeMCU nothing lies on top of anything else; wires leave at the "
 	"short ends, because the plastic of the pin headers closes off the long sides.",
 	"Short wires lie flat, long ones go over them: 19 under 25 and 26, 20 under "
-	"29, 31 under 25, 26 and 27. The outlines of the boards are estimates; the "
+	"29, 31 under 25. The outlines of the boards are estimates; the "
 	"pin positions count.",
 )
 for i, s in enumerate(notes):
