@@ -32,7 +32,7 @@ static bool quiet = true;
 /* ---- CS5460A ---- */
 static uint32_t reg[32];
 static bool running, cal;
-static double cyc, sum_e, sum_i2, acc;	/* energy accumulated for pulses */
+static double cyc, sum_e, sum_i, sum_i2, acc;	/* energy accumulated for pulses */
 static double low_until[2];		/* EOUT, EDIR */
 
 static void (*isr[17])();
@@ -49,7 +49,7 @@ static void chip_reset()
 	reg[6] = 0xFA000;
 	reg[15] = 1;
 	running = cal = false;
-	acc = cyc = sum_e = sum_i2 = 0;
+	acc = cyc = sum_e = sum_i = sum_i2 = 0;
 }
 
 /* one millisecond */
@@ -60,13 +60,16 @@ static void tick()
 	now_ms += 1;
 	true_ah += true_a/3600e3;
 	if (dead || (!running && !cal)) return;
-	raw = true_a*SHUNT_OHM/0.05*GAIN + OFFSET;
+	/* noise: about 1.5 uV in a cycle of one second */
+	raw = true_a*SHUNT_OHM/0.05*GAIN + OFFSET +
+			2e-3*(rand()/(double)RAND_MAX - .5)*1.7;
 	i = raw + (cal ? 0 : sfr(reg[1]));
 	if (i > 1) i = 1;
 	if (i < -1) i = -1;
 	v = V_OFF + sfr(reg[3]);
 	cyc += 4;
 	sum_e += v*i*4;
+	sum_i += i*4;
 	sum_i2 += i*i*4;
 	if (!cal) acc += v*i*reg[6]/32./1000.;
 	/* mechanical mode: 128 ms low, one at a time per pin */
@@ -83,7 +86,7 @@ static void tick()
 	n = reg[5];
 	if (cyc < n) return;
 	if (cal) {
-		reg[1] = frs(-sum_i2/cyc > 0 ? 0 : -raw);
+		reg[1] = frs(-sum_i/cyc);
 		cal = false;
 	} else {
 		reg[10] = frs(sum_e/4096);
@@ -91,7 +94,7 @@ static void tick()
 		reg[12] = (uint32_t)(fabs(v)*16777216);
 	}
 	reg[15] |= 1 << 23;
-	cyc = sum_e = sum_i2 = 0;
+	cyc = sum_e = sum_i = sum_i2 = 0;
 }
 
 static std::vector<uint8_t> rx;
@@ -108,7 +111,7 @@ uint8_t Spi::transfer(uint8_t out)
 		if (c < 0x40) shift = reg[c >> 1];
 		else if (c == 0xE8) running = true;
 		else if (c == 0xA0) running = false;
-		else if (c == 0xC9) { cal = true; cyc = sum_e = sum_i2 = 0; }
+		else if (c == 0xC9) { cal = true; cyc = sum_e = sum_i = sum_i2 = 0; }
 		return 0xFF;
 	}
 	if (c < 0x40) {
@@ -225,8 +228,9 @@ int main(int argc, char **argv)
 	check("current without calibration: the offset, A", last.amp,
 			OFFSET*166.667, .01);
 	type("cal zero");
-	run(20);
-	check("current after cal zero, A", last.amp, 0, .002);
+	run(80);
+	check("offset after cal zero, uV", (sfr(set.ioff) + OFFSET)*50e3, 0, .6);
+	check("current after cal zero, A", last.amp, 0, .01);
 
 	true_a = 50;
 	run(10);
@@ -290,7 +294,8 @@ int main(int argc, char **argv)
 	run(700);
 	check("RTC memory holds the total, Ah", store_total(), last.ah, 1e-9);
 	memset(rtc, 0x5A, sizeof(rtc));
-	check("flash holds the total, Ah", store_total(), last.ah, 1e-9);
+	/* the noise can give a pulse after the last save */
+	check("flash holds the total, Ah", store_total(), last.ah, 1.1*pulse);
 	flash["/total"][10] ^= 1;
 	check("damaged flash is not used, Ah", store_total(), 0, 0);
 	w = set.a_fs;

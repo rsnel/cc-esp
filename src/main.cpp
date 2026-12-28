@@ -17,6 +17,7 @@
 #include "store.h"
 
 #define CAL_CYCLES	30	/* seconds of averaging in 'cal current' */
+#define ZERO_CYCLES	60	/* and in 'cal zero' */
 
 static CS5460A chip(PIN_CS);
 static volatile uint32_t n_pos, n_neg;
@@ -31,7 +32,10 @@ static bool clipped;			/* in this period */
 static double cal_sum;
 static int cal_n;			/* cycles to go in 'cal current' */
 static float cal_amp;
+static int zero_n;			/* cycles to go in 'cal zero' */
 static bool watch;
+
+static void cal_show();
 
 static void IRAM_ATTR eout_isr()
 {
@@ -106,6 +110,29 @@ static void cal_current_cycle(float i)
 			set.a_fs, A_FS_DEFAULT);
 }
 
+/* the chip calibrates in a single cycle, so with the noise of one second; the
+ * average over a minute takes away what is left */
+static void cal_zero_cycle(float i)
+{
+	float avg;
+
+	cal_sum += i;
+	if (--zero_n) return;
+	avg = cal_sum/ZERO_CYCLES;
+	if (fabsf(avg) > .001f) {
+		logf("cal zero: %+.4f A left, is there a current? Not "
+				"corrected\n", avg*set.a_fs);
+		return;
+	}
+	count();
+	set.ioff = chip.ioff = CS5460A::sreg(CS5460A::sfrac(chip.ioff) - avg);
+	store_settings();
+	chip.begin();
+	logf("cal zero: done, corrected by another %+.4f A\n",
+			-avg*set.a_fs);
+	cal_show();
+}
+
 /* a new cycle from the chip */
 static void cycle()
 {
@@ -127,6 +154,7 @@ static void cycle()
 	n_i++;
 	ah_e += last_i*(double)set.a_fs*(CS_CYCLE_COUNT/4000.)/3600.;
 	if (cal_n) cal_current_cycle(last_i);
+	if (zero_n) cal_zero_cycle(last_i);
 	if (watch)
 		logf("%+9.4f A  %+9.4f %%  V %.4f  EOUT %u  EDIR %u  "
 				"total %.4f Ah%s\n", last_i*set.a_fs,
@@ -166,7 +194,7 @@ static void help()
 	logln("watch                a line per second on/off");
 	logln("regs                 registers of the CS5460A");
 	logln("total set <Ah>       set the total");
-	logln("cal zero             offset; no current through the shunt!");
+	logln("cal zero             offset (1 min); no current through the shunt!");
 	logln("cal zero off         forget the offset");
 	logln("cal current <A>      scale from a known, steady current (30 s)");
 	logln("cal scale <A>        set the current at full scale");
@@ -194,6 +222,8 @@ static void command(const char *s)
 	else if (!strcmp(s, "watch")) watch = !watch;
 	else if (!strcmp(s, "regs")) chip.dump();
 	else if (!strcmp(s, "cal show")) cal_show();
+	else if (cal_n + zero_n && !strncmp(s, "cal ", 4))
+		logln("a calibration is running, wait for it");
 	else if (!strcmp(s, "cal zero")) {
 		count();
 		if (!chip.calibrate_ioff()) {
@@ -204,7 +234,9 @@ static void command(const char *s)
 		}
 		set.ioff = chip.ioff;
 		store_settings();
-		cal_show();
+		cal_sum = 0;
+		zero_n = ZERO_CYCLES;
+		logf("cal zero: averaging for %d s\n", ZERO_CYCLES);
 	} else if (!strcmp(s, "cal zero off")) {
 		count();
 		set.ioff = chip.ioff = 0;

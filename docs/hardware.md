@@ -160,3 +160,12 @@ resistors, reads as 109.3 A):
 * 3696 cycles in 3701 s, no restarts. 30 times a cycle was seen twice and
   skipped; counted, that would have made the energy total 0.9 Ah too high.
 * WiFi, MQTT and the console over MQTT work.
+
+**2026-12-28, night run of the real firmware** (inputs at 0 V, 6.8 hours):
+
+* Pulses 0.1262 Ah, energy register 0.1285 Ah: they agree (less than a pulse).
+* But both should be 0: 18.8 mA on average, 5.6 µV or 0.45 Ah per day, 15 times
+  more than in the drift test. At the end still 18.0 mA, so constant: the
+  calibration was off, not drifting. Probably `cal zero` before it was warm;
+  the chip also calibrates in one cycle, with the noise of one second. Since
+  then `cal zero` averages for another minute. Not confirmed yet.

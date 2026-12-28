@@ -43,7 +43,7 @@ Over USB, or over MQTT with `python3 scripts/console.py`.
 | `watch` | a line per second, on/off |
 | `regs` | registers of the CS5460A |
 | `total set <Ah>` | set the total |
-| `cal zero` | measure the offset; no current through the shunt |
+| `cal zero` | measure the offset (1 minute); no current through the shunt, warmed up |
 | `cal zero off` | forget the offset |
 | `cal current <A>` | set the scale from a known, steady current (30 s) |
 | `cal scale <A>` | set the current at full scale (nominal 166.667 A) |
@@ -56,7 +56,7 @@ The calibration is kept in flash. The offset from the test program is not: do
 
 ## Calibrating with the shunt
 
-1. Everything connected, loads off, warmed up: `cal zero`. The electronics' own
+1. Everything connected, loads off, warmed up (half an hour or more): `cal zero`. The electronics' own
    current must not flow through the shunt at that moment: with 0 V on the load
    side, feed them from USB with the DC-DC converter disconnected.
 2. 0 V on the load side of the shunt: `cal reverse`, once.
