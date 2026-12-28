@@ -169,3 +169,7 @@ resistors, reads as 109.3 A):
   calibration was off, not drifting. Probably `cal zero` before it was warm;
   the chip also calibrates in one cycle, with the noise of one second. Since
   then `cal zero` averages for another minute. Not confirmed yet.
+
+**2026-12-28, the new `cal zero`** (warm board, inputs at 0 V, 1.4 hours): total
+0.0000 Ah, energy register −0.0002 Ah. That is about 0.1 mA or 0.003 Ah per day,
+so the offset of the night run came from the calibration. OTA works.
